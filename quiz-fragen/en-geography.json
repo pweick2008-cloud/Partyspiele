@@ -1,303 +1,247 @@
 [
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "What is the capital of the United Kingdom?",
-    "antwort": "London",
+    "frage": "What is the capital of the Republic of Ireland?",
+    "antwort": "Dublin",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "How many states does the USA have?",
-    "antwort": "50",
-    "akzeptiert": [
-      "fifty"
-    ],
+    "frage": "Which country is famous for kangaroos and koalas?",
+    "antwort": "Australia",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "In which US state is Hollywood?",
-    "antwort": "California",
+    "frage": "What is the capital of Scotland?",
+    "antwort": "Edinburgh",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "Which river flows through London?",
-    "antwort": "Thames",
-    "akzeptiert": [
-      "the Thames",
-      "River Thames"
-    ],
+    "frage": "Which US state is made up of islands in the Pacific Ocean?",
+    "antwort": "Hawaii",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "Which four countries make up the United Kingdom?",
-    "antwort": "England, Scotland, Wales and Northern Ireland",
+    "frage": "What is the capital of India?",
+    "antwort": "New Delhi",
     "akzeptiert": [
-      "England Scotland Wales Northern Ireland"
+      "Delhi"
     ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Alle vier müssen genannt sein, die Reihenfolge ist egal."
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "What is the capital of Australia?",
-    "antwort": "Canberra",
+    "frage": "Which city in north-west England is the home town of the Beatles?",
+    "antwort": "Liverpool",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "What is the highest mountain in the UK?",
-    "antwort": "Ben Nevis",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "What is the name of the narrow sea between England and France?",
-    "antwort": "English Channel",
+    "frage": "Which famous waterfalls lie on the border between the USA and Canada?",
+    "antwort": "Niagara Falls",
     "akzeptiert": [
-      "the Channel"
+      "Niagara"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 5,
-    "frage": "Which US city is known as 'the Windy City'?",
-    "antwort": "Chicago",
+    "runde": 1,
+    "stufe": 4,
+    "frage": "What is the Aboriginal name of the huge red rock in central Australia, also called Ayers Rock?",
+    "antwort": "Uluru",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 5,
-    "frage": "What is the capital of Wales?",
-    "antwort": "Cardiff",
+    "frage": "South Africa has three capital cities. In which one does the parliament meet?",
+    "antwort": "Cape Town",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
+    "stufe": 5,
+    "frage": "What is the largest freshwater lake in the British Isles, located in Northern Ireland?",
+    "antwort": "Lough Neagh",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
     "stufe": 1,
-    "frage": "In which US city can you visit the Statue of Liberty?",
-    "antwort": "New York",
+    "frage": "Which ocean lies off the east coast of the USA?",
+    "antwort": "Atlantic Ocean",
     "akzeptiert": [
-      "New York City",
-      "NYC"
+      "Atlantic"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "Which country is directly north of the USA?",
-    "antwort": "Canada",
+    "frage": "Which is the largest city in California, home to Hollywood?",
+    "antwort": "Los Angeles",
+    "akzeptiert": [
+      "LA",
+      "L.A."
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "What is the capital of Northern Ireland?",
+    "antwort": "Belfast",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "Which famous London square has Nelson's Column in the middle?",
+    "antwort": "Trafalgar Square",
+    "akzeptiert": [
+      "Trafalgar"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Which Indian city, the country's financial centre, used to be called Bombay?",
+    "antwort": "Mumbai",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Which US state is known as 'the Lone Star State'?",
+    "antwort": "Texas",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "Which chain of hills and mountains is called 'the backbone of England'?",
+    "antwort": "Pennines",
+    "akzeptiert": [
+      "the Pennines"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "Which US national park, mostly in Wyoming, is famous for the geyser 'Old Faithful'?",
+    "antwort": "Yellowstone",
+    "akzeptiert": [
+      "Yellowstone National Park"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "What is the name of the southernmost point of Africa, in South Africa? (It is NOT the Cape of Good Hope.)",
+    "antwort": "Cape Agulhas",
+    "akzeptiert": [
+      "Agulhas"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „Cape of Good Hope“ zählt nicht."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "Which river forms a large part of the border between Texas and Mexico?",
+    "antwort": "Rio Grande",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
     "stufe": 1,
-    "frage": "Which country is directly south of the USA?",
-    "antwort": "Mexico",
+    "frage": "What is the popular name of the great bell in the clock tower of the Houses of Parliament in London?",
+    "antwort": "Big Ben",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 1,
-    "frage": "What is the name of the giant Ferris wheel on the River Thames in London?",
-    "antwort": "London Eye",
-    "akzeptiert": [
-      "the London Eye"
-    ],
+    "frage": "On which continent is South Africa?",
+    "antwort": "Africa",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 1,
-    "frage": "Which famous London bridge with two towers can open in the middle to let ships through?",
-    "antwort": "Tower Bridge",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „London Bridge“ ist falsch."
-  },
-  {
-    "stufe": 1,
-    "frage": "Which ocean lies off the west coast of the USA?",
-    "antwort": "Pacific",
-    "akzeptiert": [
-      "Pacific Ocean",
-      "the Pacific"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 2,
-    "frage": "Which US state, home to Miami and Disney World, lies in the far south-east?",
-    "antwort": "Florida",
+    "frage": "What is the name of the world's largest coral reef, off the coast of Queensland, Australia?",
+    "antwort": "Great Barrier Reef",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 2,
-    "frage": "Which famous, huge canyon is in Arizona?",
-    "antwort": "Grand Canyon",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "Which city in the Nevada desert is famous for its casinos?",
-    "antwort": "Las Vegas",
+    "frage": "Which US monument in South Dakota shows the faces of four presidents carved into a mountain?",
+    "antwort": "Mount Rushmore",
     "akzeptiert": [
-      "Vegas"
+      "Rushmore"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 2,
-    "frage": "Which famous red bridge is in San Francisco?",
-    "antwort": "Golden Gate Bridge",
-    "akzeptiert": [
-      "Golden Gate"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "In which Australian city is the famous Opera House?",
-    "antwort": "Sydney",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "Which country is England's northern neighbour on the island of Great Britain?",
-    "antwort": "Scotland",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 3,
-    "frage": "Which is the largest US state by area?",
-    "antwort": "Alaska",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Texas ist falsch (zweitgrößter)."
+    "frage": "Which flat-topped mountain overlooks the city of Cape Town?",
+    "antwort": "Table Mountain",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 3,
-    "frage": "Which US city is famous for jazz music and its Mardi Gras carnival?",
-    "antwort": "New Orleans",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "Which Scottish lake is said to be home to a monster called 'Nessie'?",
-    "antwort": "Loch Ness",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "What is the name of the famous prehistoric stone circle in southern England?",
-    "antwort": "Stonehenge",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "Which street in New York is famous for its theatres and musicals?",
-    "antwort": "Broadway",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "Which country is the only one that shares a land border with the UK?",
-    "antwort": "Ireland",
+    "frage": "Which river in India is holy to Hindus?",
+    "antwort": "Ganges",
     "akzeptiert": [
-      "Republic of Ireland",
-      "Eire"
+      "Ganga"
     ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Gemeint ist die Republik Irland (Grenze zu Nordirland)."
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 4,
-    "frage": "Which mountain range runs through the west of the USA and Canada?",
-    "antwort": "Rocky Mountains",
-    "akzeptiert": [
-      "the Rockies",
-      "Rockies"
-    ],
+    "frage": "Which US city in Michigan is known as 'the Motor City' because of its car industry?",
+    "antwort": "Detroit",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 4,
-    "frage": "What is the name of the oldest and most famous university in the USA, near Boston?",
-    "antwort": "Harvard",
+    "frage": "What is the highest mountain in Wales?",
+    "antwort": "Snowdon",
     "akzeptiert": [
-      "Harvard University"
+      "Yr Wyddfa",
+      "Mount Snowdon"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 4,
-    "frage": "Which two famous English university cities are together called 'Oxbridge'?",
-    "antwort": "Oxford and Cambridge",
-    "akzeptiert": [
-      "Cambridge and Oxford"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Beide Städte müssen genannt sein."
-  },
-  {
-    "stufe": 4,
-    "frage": "Which sea lies between Great Britain and Ireland?",
-    "antwort": "Irish Sea",
-    "akzeptiert": [
-      "the Irish Sea"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "Which great river flows from Minnesota south to the Gulf of Mexico?",
-    "antwort": "Mississippi",
-    "akzeptiert": [
-      "Mississippi River"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "What is the name of the area in California where many tech companies like Apple and Google have their headquarters?",
-    "antwort": "Silicon Valley",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 5,
-    "frage": "What is the longest river in the UK?",
-    "antwort": "Severn",
-    "akzeptiert": [
-      "River Severn",
-      "the Severn"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „Thames“ ist falsch (zweitlängster)."
+    "frage": "What is the capital of the US state of New York?",
+    "antwort": "Albany",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „New York City“ zählt nicht."
   },
   {
+    "runde": 3,
     "stufe": 5,
-    "frage": "What is the name of the island state south of mainland Australia?",
-    "antwort": "Tasmania",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the smallest US state by area?",
-    "antwort": "Rhode Island",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which famous old highway ran from Chicago to Los Angeles?",
-    "antwort": "Route 66",
-    "akzeptiert": [
-      "Route Sixty-Six",
-      "US Route 66"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the largest city in Scotland?",
-    "antwort": "Glasgow",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Edinburgh ist falsch (Hauptstadt, aber kleiner)."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the name of the area with many lakes and mountains in north-west England, a popular national park?",
-    "antwort": "Lake District",
-    "akzeptiert": [
-      "the Lakes"
-    ],
+    "frage": "Which Scottish city on the North Sea coast is known as 'the Granite City'?",
+    "antwort": "Aberdeen",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   }
 ]

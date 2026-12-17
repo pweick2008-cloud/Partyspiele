@@ -1,416 +1,335 @@
 [
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "Translate into English: „Ich habe Hunger.“",
-    "antwort": "I am hungry.",
+    "frage": "Translate into English: „Ich komme aus Deutschland.“",
+    "antwort": "I come from Germany.",
     "akzeptiert": [
-      "I'm hungry"
+      "I'm from Germany."
     ],
     "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "Translate into English: „Wie spät ist es?“",
-    "antwort": "What time is it?",
+    "frage": "Translate into English: „Das Wetter ist heute schön.“",
+    "antwort": "The weather is nice today.",
     "akzeptiert": [
-      "What's the time?"
+      "It's a nice day today.",
+      "The weather is beautiful today."
     ],
     "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "Translate into English: „Kannst du mir bitte helfen?“",
-    "antwort": "Can you help me, please?",
+    "frage": "Translate into English: „Ich gehe jeden Tag zu Fuß zur Schule.“",
+    "antwort": "I walk to school every day.",
     "akzeptiert": [
-      "Could you help me please",
-      "Can you please help me"
+      "I go to school on foot every day."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I go to school every day“ ohne „zu Fuß“ zählt nicht."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "Translate into English: „Wo ist der Bahnhof?“",
-    "antwort": "Where is the train station?",
+    "frage": "Translate into English: „Darf ich das Fenster öffnen?“",
+    "antwort": "May I open the window?",
     "akzeptiert": [
-      "Where is the station?",
-      "Where's the railway station?"
+      "Can I open the window?"
     ],
     "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "Translate into English: „Ich freue mich auf die Ferien.“",
-    "antwort": "I'm looking forward to the holidays.",
+    "frage": "Translate into English: „Ich lerne gerade für den Test.“",
+    "antwort": "I'm studying for the test right now.",
     "akzeptiert": [
-      "I am looking forward to the holidays",
-      "I'm looking forward to the vacation"
+      "I'm learning for the test at the moment.",
+      "I'm revising for the test."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I'm happy about the holidays“ ist zu ungenau, „looking forward to“ ist gemeint."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Verlaufsform (I'm studying/learning) sollte erkennbar sein."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "Explain in English: „Es regnet in Strömen.“",
-    "antwort": "It's raining cats and dogs.",
+    "frage": "Translate into English: „Wir haben uns lange nicht gesehen.“",
+    "antwort": "We haven't seen each other for a long time.",
     "akzeptiert": [
-      "It's pouring",
-      "It is pouring with rain",
-      "It's raining heavily"
+      "Long time no see!",
+      "It's been a long time since we last met."
     ],
     "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "Translate into English: „Ich wohne seit drei Jahren in Berlin.“",
-    "antwort": "I have lived in Berlin for three years.",
+    "frage": "Translate into English: „Das Haus wird gerade renoviert.“",
+    "antwort": "The house is being renovated.",
     "akzeptiert": [
-      "I have been living in Berlin for three years",
-      "I've lived in Berlin for three years"
+      "The house is being renovated at the moment.",
+      "They are renovating the house right now."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Wichtig ist das Present Perfect mit „for“; „I live in Berlin since three years“ ist falsch."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "Translate into English: „Wenn ich Zeit hätte, würde ich dich besuchen.“",
-    "antwort": "If I had time, I would visit you.",
+    "frage": "Translate into English: „Ich habe ihn gebeten, mir zu helfen.“",
+    "antwort": "I asked him to help me.",
     "akzeptiert": [
-      "If I had time I'd visit you",
-      "If I had the time, I would visit you"
+      "I asked him for help."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Gefordert ist der Conditional Type 2 (If I had …, I would …)."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I begged him“ für „gebeten“ zählt nur mit Nachsicht; Kern: asked him to help."
   },
   {
+    "runde": 1,
     "stufe": 5,
-    "frage": "Explain in English what this means (not word for word): „Das ist nicht mein Bier.“",
-    "antwort": "That's not my problem.",
+    "frage": "Explain in English what this means (not word for word): „Ich habe die Nase voll.“",
+    "antwort": "I'm fed up (with it).",
     "akzeptiert": [
-      "That's none of my business",
-      "Not my business",
-      "That's not my concern"
+      "I've had enough.",
+      "I'm sick of it.",
+      "I'm sick and tired of it."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Wörtlich „I have the nose full“ ist falsch."
   },
   {
+    "runde": 1,
     "stufe": 5,
-    "frage": "Translate into English (as people really say it): „Ich drücke dir die Daumen.“",
-    "antwort": "I'll keep my fingers crossed for you.",
+    "frage": "Explain in English what this means (not word for word): „Das ist nicht das Gelbe vom Ei.“",
+    "antwort": "It's not ideal.",
     "akzeptiert": [
-      "Fingers crossed",
-      "I'll cross my fingers for you",
-      "I'm keeping my fingers crossed"
+      "It's not the best.",
+      "It's not great.",
+      "It's nothing to write home about.",
+      "It's not the best solution."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Wörtlich „the yellow of the egg“ ist falsch."
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "Translate into English: „Ich bin müde.“",
-    "antwort": "I am tired.",
+    "frage": "Translate into English: „Mein Lieblingsfach ist Englisch.“",
+    "antwort": "My favourite subject is English.",
     "akzeptiert": [
-      "I'm tired"
+      "My favorite subject is English."
     ],
     "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "Translate into English: „Wie heißt du?“",
-    "antwort": "What's your name?",
+    "frage": "Translate into English: „Heute ist Montag.“",
+    "antwort": "Today is Monday.",
     "akzeptiert": [
-      "What is your name?"
+      "It's Monday today."
     ],
     "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "Translate into English: „Ich spiele gern Fußball.“",
+    "antwort": "I like playing football.",
+    "akzeptiert": [
+      "I like to play football.",
+      "I like playing soccer.",
+      "I enjoy playing football."
+    ],
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+  },
+  {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "Translate into English: „Wie komme ich zum Museum?“",
+    "antwort": "How do I get to the museum?",
+    "akzeptiert": [
+      "How can I get to the museum?",
+      "What's the way to the museum?"
+    ],
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „How come I to the museum?“ ist falsch."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Translate into English: „Ich war noch nie in London.“",
+    "antwort": "I have never been to London.",
+    "akzeptiert": [
+      "I've never been to London."
+    ],
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I was never in London“ zählt nur halb – Present Perfect erwartet."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Translate into English: „Könntest du bitte leiser sein?“",
+    "antwort": "Could you be quieter, please?",
+    "akzeptiert": [
+      "Could you please be quiet?",
+      "Could you keep it down, please?",
+      "Could you please be less loud?"
+    ],
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "Translate into English: „Er sagte, dass er müde sei.“",
+    "antwort": "He said (that) he was tired.",
+    "akzeptiert": [
+      "He said he was tired."
+    ],
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Indirekte Rede mit Zeitverschiebung (was) erwartet."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "Translate into English: „Mir wurde das Fahrrad gestohlen.“",
+    "antwort": "My bike was stolen.",
+    "akzeptiert": [
+      "My bicycle was stolen.",
+      "I had my bike stolen.",
+      "Someone stole my bike."
+    ],
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "Explain in English what this means (not word for word): „Hast du Tomaten auf den Augen?“",
+    "antwort": "Are you blind? / Can't you see it?",
+    "akzeptiert": [
+      "Are you blind?",
+      "Can't you see it?",
+      "Can't you see what's right in front of you?"
+    ],
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Wörtlich „tomatoes on your eyes“ ist falsch."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "Explain in English what this means (not word for word): „Das ist nur ein Katzensprung.“",
+    "antwort": "It's just a stone's throw (away).",
+    "akzeptiert": [
+      "It's a stone's throw away.",
+      "It's very close.",
+      "It's just around the corner.",
+      "It's not far at all."
+    ],
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Wörtlich „a cat's jump“ ist falsch."
+  },
+  {
+    "runde": 3,
     "stufe": 1,
-    "frage": "Translate into English: „Ich mag Pizza.“",
-    "antwort": "I like pizza.",
+    "frage": "Translate into English: „Ich habe heute Geburtstag.“",
+    "antwort": "It's my birthday today.",
     "akzeptiert": [
-      "I love pizza"
+      "Today is my birthday."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I have birthday today“ ist falsch."
   },
   {
+    "runde": 3,
     "stufe": 1,
-    "frage": "Translate into English: „Wo wohnst du?“",
-    "antwort": "Where do you live?",
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
-    "stufe": 1,
-    "frage": "Translate into English: „Gute Nacht und schlaf gut!“",
-    "antwort": "Good night and sleep well!",
+    "frage": "Translate into English: „Danke für deine Hilfe.“",
+    "antwort": "Thank you for your help.",
     "akzeptiert": [
-      "Good night, sleep tight",
-      "Night, sleep well"
+      "Thanks for your help."
     ],
     "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
-    "stufe": 1,
-    "frage": "Translate into English: „Ich habe einen Bruder.“",
-    "antwort": "I have a brother.",
-    "akzeptiert": [
-      "I've got a brother",
-      "I have got a brother"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
+    "runde": 3,
     "stufe": 2,
-    "frage": "Translate into English: „Ich verstehe das nicht.“",
-    "antwort": "I don't understand (that).",
+    "frage": "Translate into English: „Ich muss jetzt gehen.“",
+    "antwort": "I have to go now.",
     "akzeptiert": [
-      "I do not understand",
-      "I don't get it"
+      "I must go now.",
+      "I've got to go now."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I must not go“ wäre ein Fehler (müssen ≠ must not)."
   },
   {
+    "runde": 3,
     "stufe": 2,
-    "frage": "Translate into English: „Kannst du das bitte wiederholen?“",
-    "antwort": "Can you repeat that, please?",
+    "frage": "Translate into English: „Kann ich mit Karte bezahlen?“",
+    "antwort": "Can I pay by card?",
     "akzeptiert": [
-      "Could you say that again, please?",
-      "Can you please repeat that?"
+      "Can I pay with my card?",
+      "Can I pay with a card?",
+      "Do you take cards?"
     ],
     "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
-    "stufe": 2,
-    "frage": "Translate into English: „Was kostet das?“",
-    "antwort": "How much is it?",
-    "akzeptiert": [
-      "How much does it cost?",
-      "How much is this?",
-      "What does it cost?"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
-    "stufe": 2,
-    "frage": "Translate into English: „Ich bin 16 Jahre alt.“",
-    "antwort": "I am 16 years old.",
-    "akzeptiert": [
-      "I'm sixteen",
-      "I am 16"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I have 16 years“ ist falsch."
-  },
-  {
-    "stufe": 2,
-    "frage": "Translate into English: „Mir ist kalt.“",
-    "antwort": "I'm cold.",
-    "akzeptiert": [
-      "I am cold",
-      "I feel cold"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „It is cold to me“ ist falsch."
-  },
-  {
-    "stufe": 2,
-    "frage": "Translate into English: „Ich habe keine Ahnung.“",
-    "antwort": "I have no idea.",
-    "akzeptiert": [
-      "No idea",
-      "I don't know",
-      "I've got no idea"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
+    "runde": 3,
     "stufe": 3,
-    "frage": "Translate into English: „Hast du Lust, ins Kino zu gehen?“",
-    "antwort": "Do you want to go to the cinema?",
+    "frage": "Translate into English: „Ich habe mich erkältet.“",
+    "antwort": "I've caught a cold.",
     "akzeptiert": [
-      "Do you fancy going to the cinema?",
-      "Would you like to go to the movies?",
-      "Do you feel like going to the cinema?"
+      "I have a cold.",
+      "I caught a cold."
     ],
     "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
+    "runde": 3,
     "stufe": 3,
-    "frage": "Translate into English: „Das ist mir egal.“",
-    "antwort": "I don't care.",
+    "frage": "Translate into English: „Pass auf dich auf!“",
+    "antwort": "Take care (of yourself)!",
     "akzeptiert": [
-      "It doesn't matter to me",
-      "I don't mind",
-      "Whatever"
+      "Take care!",
+      "Look after yourself!",
+      "Take care of yourself!"
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „Pass on you up“ o.Ä. ist falsch."
   },
   {
-    "stufe": 3,
-    "frage": "Translate into English: „Ich habe gestern meinen Schlüssel verloren.“",
-    "antwort": "I lost my key yesterday.",
-    "akzeptiert": [
-      "Yesterday I lost my key",
-      "I lost my keys yesterday"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Mit „yesterday“ steht Simple Past; „I have lost my key yesterday“ ist falsch."
-  },
-  {
-    "stufe": 3,
-    "frage": "Translate into English: „Viel Glück bei der Prüfung!“",
-    "antwort": "Good luck in the exam!",
-    "akzeptiert": [
-      "Good luck with your exam!",
-      "Good luck on your test!"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
-    "stufe": 3,
-    "frage": "Translate into English: „Es tut mir leid, dass ich zu spät bin.“",
-    "antwort": "I'm sorry I'm late.",
-    "akzeptiert": [
-      "Sorry I'm late",
-      "I am sorry for being late",
-      "Sorry for being late"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
-    "stufe": 3,
-    "frage": "Translate into English: „Ich bekomme ein neues Handy.“",
-    "antwort": "I'm getting a new phone.",
-    "akzeptiert": [
-      "I am getting a new mobile",
-      "I'll get a new phone",
-      "I get a new phone"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I become a new phone“ ist falsch (false friend)."
-  },
-  {
+    "runde": 3,
     "stufe": 4,
-    "frage": "Translate into English: „Ich hätte das nicht tun sollen.“",
-    "antwort": "I shouldn't have done that.",
+    "frage": "Translate into English: „Hättest du mich angerufen, wäre ich gekommen.“",
+    "antwort": "If you had called me, I would have come.",
     "akzeptiert": [
-      "I should not have done that",
-      "I shouldn't have done it"
+      "Had you called me, I would have come.",
+      "If you had phoned me, I would have come."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Bedingungssatz Typ 3 erwartet."
   },
   {
+    "runde": 3,
     "stufe": 4,
-    "frage": "Translate into English: „Das Buch wurde von vielen Menschen gelesen.“",
-    "antwort": "The book was read by many people.",
+    "frage": "Translate into English: „Je mehr ich lerne, desto mehr weiß ich.“",
+    "antwort": "The more I learn, the more I know.",
     "akzeptiert": [
-      "The book has been read by many people",
-      "Many people read the book"
+      "The more I study, the more I know."
     ],
     "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
   },
   {
-    "stufe": 4,
-    "frage": "Translate into English: „Du musst nicht kommen.“",
-    "antwort": "You don't have to come.",
-    "akzeptiert": [
-      "You do not have to come",
-      "You needn't come",
-      "You don't need to come"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „You mustn't come“ ist falsch (bedeutet „du darfst nicht kommen“)."
-  },
-  {
-    "stufe": 4,
-    "frage": "Explain in English what this means (not word for word): „Das ist ein Kinderspiel.“",
-    "antwort": "That's a piece of cake.",
-    "akzeptiert": [
-      "That's child's play",
-      "That's easy",
-      "That's very easy",
-      "It's a piece of cake"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
-    "stufe": 4,
-    "frage": "Translate into English: „Ich bin fix und fertig.“",
-    "antwort": "I'm exhausted.",
-    "akzeptiert": [
-      "I'm worn out",
-      "I'm totally tired",
-      "I'm completely exhausted",
-      "I'm knackered",
-      "I'm done"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
-    "stufe": 4,
-    "frage": "Translate into English: „Du gehst mir auf die Nerven.“",
-    "antwort": "You're getting on my nerves.",
-    "akzeptiert": [
-      "You get on my nerves",
-      "You're annoying me",
-      "You're annoying"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
+    "runde": 3,
     "stufe": 5,
-    "frage": "Explain in English what this means (not word for word): „Ich verstehe nur Bahnhof.“",
-    "antwort": "It's all Greek to me.",
+    "frage": "Explain in English what this means (not word for word): „Das ist Schnee von gestern.“",
+    "antwort": "That's old news.",
     "akzeptiert": [
-      "I don't understand anything",
-      "I don't understand a thing",
-      "I have no idea what you're talking about"
+      "That's water under the bridge.",
+      "That's ancient history.",
+      "That's in the past.",
+      "Nobody cares about that anymore."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Wörtlich „snow from yesterday“ ist falsch."
   },
   {
+    "runde": 3,
     "stufe": 5,
-    "frage": "Explain in English what this means (not word for word): „Da habe ich Schwein gehabt.“",
-    "antwort": "I was lucky.",
+    "frage": "Explain in English what this means (not word for word): „Er hat zwei linke Hände.“",
+    "antwort": "He's clumsy.",
     "akzeptiert": [
-      "I got lucky",
-      "I was really lucky",
-      "That was lucky",
-      "Lucky me"
+      "He's all thumbs.",
+      "He's not good with his hands.",
+      "He's very clumsy."
     ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
-    "stufe": 5,
-    "frage": "Explain in English what this means (not word for word): „Das kommt nicht in die Tüte!“",
-    "antwort": "No way!",
-    "akzeptiert": [
-      "Out of the question",
-      "That's out of the question",
-      "Absolutely not"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch."
-  },
-  {
-    "stufe": 5,
-    "frage": "Translate into English (as people really say it): „Ich bin ganz Ohr.“",
-    "antwort": "I'm all ears.",
-    "akzeptiert": [
-      "I am all ears",
-      "I'm listening",
-      "I'm listening carefully"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I am completely ear“ ist falsch."
-  },
-  {
-    "stufe": 5,
-    "frage": "Translate into English: „Ich bin es gewohnt, früh aufzustehen.“",
-    "antwort": "I'm used to getting up early.",
-    "akzeptiert": [
-      "I am used to getting up early",
-      "I'm used to waking up early"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I used to get up early“ ist falsch (bedeutet „früher stand ich früh auf“)."
-  },
-  {
-    "stufe": 5,
-    "frage": "Translate into English: „Ich lasse mir die Haare schneiden.“",
-    "antwort": "I'm having my hair cut.",
-    "akzeptiert": [
-      "I'm getting my hair cut",
-      "I have my hair cut",
-      "I get my hair cut",
-      "I'm getting a haircut"
-    ],
-    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. „I let my hair cut“ ist falsch."
+    "bewertung": "Mediation: Es zählt eine sinngemäß richtige englische Übersetzung, nicht wörtlich. Kleine Grammatikfehler sind okay, eine deutsche Antwort ist falsch. Wörtlich „two left hands“ ist falsch (im Englischen: two left feet = schlechter Tänzer)."
   }
 ]

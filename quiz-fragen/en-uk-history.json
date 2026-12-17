@@ -1,335 +1,319 @@
 [
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "Which British Prime Minister led the country during World War II?",
-    "antwort": "Winston Churchill",
+    "frage": "Which famous British passenger ship sank in 1912 after hitting an iceberg on its first voyage?",
+    "antwort": "Titanic",
     "akzeptiert": [
-      "Churchill"
+      "RMS Titanic",
+      "the Titanic"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "Which union did the United Kingdom leave in 2020 after the Brexit vote?",
-    "antwort": "European Union",
+    "frage": "Which seafaring warriors from Scandinavia began raiding Britain at the end of the 8th century, for example the monastery of Lindisfarne in 793?",
+    "antwort": "Vikings",
     "akzeptiert": [
-      "EU",
-      "the EU"
+      "the Vikings",
+      "Norsemen",
+      "Danes"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "Which English king had six wives?",
-    "antwort": "Henry VIII",
+    "frage": "What is the name of Britain's public health service, founded in 1948, which gives free medical care to everyone?",
+    "antwort": "NHS",
     "akzeptiert": [
-      "Henry the Eighth",
-      "Henry 8"
+      "National Health Service"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "In which year did the Battle of Hastings take place?",
-    "antwort": "1066",
+    "frage": "Which playwright wrote 'Romeo and Juliet' and 'Hamlet' and performed at the Globe Theatre in Elizabethan London?",
+    "antwort": "William Shakespeare",
+    "akzeptiert": [
+      "Shakespeare"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "What do we call the time in the 18th and 19th century when machines and factories changed Britain?",
-    "antwort": "Industrial Revolution",
+    "frage": "Which royal family came to the English throne in 1485 with Henry VII and ended with Elizabeth I?",
+    "antwort": "Tudors",
+    "akzeptiert": [
+      "Tudor",
+      "House of Tudor",
+      "the Tudors"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "Which wall did the Romans build across northern England?",
-    "antwort": "Hadrian's Wall",
+    "frage": "To which country did Britain hand back Hong Kong in 1997?",
+    "antwort": "China",
     "akzeptiert": [
-      "Hadrians Wall"
+      "People's Republic of China",
+      "PRC"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "Who was the first female Prime Minister of the UK?",
-    "antwort": "Margaret Thatcher",
+    "frage": "Which Scottish king defeated the English army at the Battle of Bannockburn in 1314?",
+    "antwort": "Robert the Bruce",
     "akzeptiert": [
-      "Thatcher"
+      "Robert I",
+      "Robert Bruce"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "In which year did the British people vote in the Brexit referendum?",
-    "antwort": "2016",
+    "frage": "What is the name of the uprising of 1381, led by Wat Tyler, in which poor people marched on London against a new tax?",
+    "antwort": "Peasants' Revolt",
+    "akzeptiert": [
+      "Peasants Revolt",
+      "Great Rising",
+      "Wat Tyler's Rebellion"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 5,
-    "frage": "Which famous document, signed by King John in 1215, limited the power of the king?",
-    "antwort": "Magna Carta",
+    "frage": "Which great survey of land and property in England was ordered by William the Conqueror and completed in 1086?",
+    "antwort": "Domesday Book",
+    "akzeptiert": [
+      "Doomsday Book",
+      "Domesday"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 5,
-    "frage": "What do we call the plan of 1605 to blow up Parliament, remembered every year on 5 November?",
-    "antwort": "Gunpowder Plot",
+    "frage": "Which MP led the campaign in Parliament that ended the British slave trade in 1807?",
+    "antwort": "William Wilberforce",
     "akzeptiert": [
-      "Guy Fawkes Night",
-      "Guy Fawkes plot"
+      "Wilberforce"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "Which famous prehistoric stone circle stands in the south of England?",
-    "antwort": "Stonehenge",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "Which country did Britain fight in the air in the 'Battle of Britain' in 1940?",
-    "antwort": "Germany",
+    "frage": "What is the code name for 6 June 1944, the day Allied troops landed on the beaches of Normandy?",
+    "antwort": "D-Day",
     "akzeptiert": [
-      "Nazi Germany"
+      "D Day",
+      "Operation Overlord",
+      "Overlord"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "Which legendary outlaw lived in Sherwood Forest and stole from the rich to give to the poor?",
-    "antwort": "Robin Hood",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "Which legendary king led the Knights of the Round Table?",
-    "antwort": "King Arthur",
+    "frage": "What is the flag of the United Kingdom often called?",
+    "antwort": "Union Jack",
     "akzeptiert": [
-      "Arthur"
+      "Union Flag"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 1,
-    "frage": "Which famous London tower, once a prison, keeps the Crown Jewels today?",
-    "antwort": "Tower of London",
-    "akzeptiert": [
-      "the Tower"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "What did Norman kings build all over England to control the country – big stone buildings with walls and towers?",
-    "antwort": "castles",
-    "akzeptiert": [
-      "castle"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 2,
     "stufe": 2,
-    "frage": "Which ancient empire conquered Britain in AD 43?",
-    "antwort": "Roman Empire",
+    "frage": "Which King of Wessex fought against the Vikings in the 9th century and is the only English king called 'the Great'?",
+    "antwort": "Alfred the Great",
     "akzeptiert": [
-      "the Romans",
-      "Romans",
-      "Rome"
+      "Alfred"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
     "stufe": 2,
-    "frage": "Which disaster destroyed a large part of London in 1666?",
-    "antwort": "Great Fire of London",
+    "frage": "At which battle in 1815 did the Duke of Wellington finally defeat Napoleon?",
+    "antwort": "Waterloo",
     "akzeptiert": [
-      "the Great Fire",
-      "fire"
+      "Battle of Waterloo"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Which British Prime Minister promised 'peace for our time' after signing the Munich Agreement with Hitler in 1938?",
+    "antwort": "Neville Chamberlain",
+    "akzeptiert": [
+      "Chamberlain"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Which Conservative Prime Minister called the Brexit referendum and resigned after the result in 2016?",
+    "antwort": "David Cameron",
+    "akzeptiert": [
+      "Cameron"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "Which Labour Prime Minister (1945–1951) built the British welfare state after World War II?",
+    "antwort": "Clement Attlee",
+    "akzeptiert": [
+      "Attlee"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "Which English sea captain sailed around the world from 1577 to 1580 and was knighted by Elizabeth I?",
+    "antwort": "Francis Drake",
+    "akzeptiert": [
+      "Sir Francis Drake",
+      "Drake"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "Which Archbishop of Canterbury was murdered in his cathedral in 1170 by knights of King Henry II?",
+    "antwort": "Thomas Becket",
+    "akzeptiert": [
+      "Becket",
+      "Thomas a Becket",
+      "Thomas à Becket"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "What were the supporters of the exiled Stuart kings called, who rose up in 1745 under 'Bonnie Prince Charlie'?",
+    "antwort": "Jacobites",
+    "akzeptiert": [
+      "Jacobite"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
+    "stufe": 1,
+    "frage": "What was the name of the deadly plague that killed about a third of England's population in 1348–49?",
+    "antwort": "Black Death",
+    "akzeptiert": [
+      "the plague",
+      "bubonic plague",
+      "plague"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
+    "stufe": 1,
+    "frage": "In which year did World War II end?",
+    "antwort": "1945",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
     "stufe": 2,
-    "frage": "What colour were the coats of British soldiers in the American War of Independence?",
-    "antwort": "red",
+    "frage": "At which sea battle in 1805 did Admiral Nelson defeat the French and Spanish fleets but lose his life?",
+    "antwort": "Trafalgar",
     "akzeptiert": [
-      "redcoats"
+      "Battle of Trafalgar"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 2,
-    "frage": "What do we call the large group of colonies that Britain ruled around the world, 'on which the sun never set'?",
-    "antwort": "British Empire",
+    "frage": "Which crop failed in Ireland in the 1840s, causing the Great Famine?",
+    "antwort": "potato",
     "akzeptiert": [
-      "the Empire"
+      "potatoes"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 2,
-    "frage": "Which war began in 1914 and was called 'the Great War' in Britain?",
-    "antwort": "World War I",
-    "akzeptiert": [
-      "First World War",
-      "WWI",
-      "World War One",
-      "the Great War"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 3,
-    "frage": "Which country joined with England in 1707 to form Great Britain?",
-    "antwort": "Scotland",
+    "frage": "Which Scottish engineer greatly improved the steam engine in the 1760s and 1770s? A unit of power is named after him.",
+    "antwort": "James Watt",
+    "akzeptiert": [
+      "Watt"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 3,
-    "frage": "Which large Asian country, called the 'jewel in the crown', became independent from Britain in 1947?",
-    "antwort": "India",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "What were the women called who fought, sometimes violently, for women's right to vote in Britain?",
-    "antwort": "suffragettes",
+    "frage": "Which famous embroidered cloth, about 70 metres long, tells the story of the Norman Conquest of England?",
+    "antwort": "Bayeux Tapestry",
     "akzeptiert": [
-      "suffragists"
+      "Bayeux"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 3,
-    "frage": "What do we call the German bombing raids on London and other British cities in 1940–41?",
-    "antwort": "the Blitz",
-    "akzeptiert": [
-      "Blitz"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "Which German code machine did British code breakers like Alan Turing crack in World War II?",
-    "antwort": "Enigma",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "Which queen, daughter of Henry VIII, was called 'the Virgin Queen'?",
-    "antwort": "Elizabeth I",
-    "akzeptiert": [
-      "Elizabeth the First",
-      "Queen Elizabeth I",
-      "Elizabeth"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 4,
-    "frage": "Which war between England and France lasted from 1337 to 1453?",
-    "antwort": "Hundred Years' War",
+    "frage": "What was the name of the ship that brought one of the first large groups of Caribbean migrants to Britain in 1948?",
+    "antwort": "Windrush",
     "akzeptiert": [
-      "Hundred Years War"
+      "Empire Windrush",
+      "HMT Empire Windrush"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 4,
-    "frage": "Which Spanish fleet tried to invade England in 1588?",
-    "antwort": "Spanish Armada",
+    "frage": "In which battle of 1916 did the British army lose almost 20,000 men killed on the very first day?",
+    "antwort": "Battle of the Somme",
     "akzeptiert": [
-      "Armada"
+      "Somme",
+      "the Somme"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 4,
-    "frage": "Which British nurse, called 'the Lady with the Lamp', cared for soldiers in the Crimean War?",
-    "antwort": "Florence Nightingale",
-    "akzeptiert": [
-      "Nightingale"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "Which part of the UK suffered a violent conflict known as 'the Troubles' until 1998?",
-    "antwort": "Northern Ireland",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "Which Labour politician was British Prime Minister from 1997 to 2007?",
-    "antwort": "Tony Blair",
-    "akzeptiert": [
-      "Blair"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "Against which country did Britain fight the Falklands War in 1982?",
-    "antwort": "Argentina",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 5,
-    "frage": "Which two royal houses fought each other in the Wars of the Roses?",
-    "antwort": "York and Lancaster",
+    "frage": "Who is usually regarded as Britain's first Prime Minister (in office 1721–1742)?",
+    "antwort": "Robert Walpole",
     "akzeptiert": [
-      "Lancaster and York"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Beide Häuser müssen genannt werden."
-  },
-  {
-    "stufe": 5,
-    "frage": "Who led Parliament's army in the English Civil War and later ruled as 'Lord Protector'?",
-    "antwort": "Oliver Cromwell",
-    "akzeptiert": [
-      "Cromwell"
+      "Walpole",
+      "Sir Robert Walpole"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 5,
-    "frage": "Which Celtic queen led a big revolt against the Romans in Britain around AD 60?",
-    "antwort": "Boudica",
+    "frage": "What is the name of the armed rebellion against British rule in Dublin at Easter 1916?",
+    "antwort": "Easter Rising",
     "akzeptiert": [
-      "Boudicca",
-      "Boadicea"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "From which French beach were over 300,000 Allied soldiers rescued by boat in 1940?",
-    "antwort": "Dunkirk",
-    "akzeptiert": [
-      "Dunkerque",
-      "Dunkirchen"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which English king was beheaded in 1649?",
-    "antwort": "Charles I",
-    "akzeptiert": [
-      "Charles the First",
-      "King Charles I"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which Scottish queen was executed in 1587 on the orders of Elizabeth I?",
-    "antwort": "Mary, Queen of Scots",
-    "akzeptiert": [
-      "Mary Stuart",
-      "Mary Queen of Scots",
-      "Mary"
+      "Easter Rebellion",
+      "Easter Uprising"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   }

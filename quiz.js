@@ -138,11 +138,33 @@ const Quiz = (() => {
       chip.title = `${k.fragen.length} Fragen`;
       if (!ok) chip.disabled = true;
       box.appendChild(chip);
+      // Am Ende eines Themenpakets mit Fragen-Sets: Auswahl 1 / 2 / 3
+      const next = QUIZ_KATEGORIEN[QUIZ_KATEGORIEN.indexOf(k) + 1];
+      if (group && (!next || next.gruppe !== group) && hasSets(group)) box.appendChild(setPicker(group));
     }
     $("quiz-cat-count").textContent = `${setup.cats.length} / ${need}`;
     $("quiz-cat-count").classList.toggle("done", setup.cats.length === need);
     const total = QUIZ_KATEGORIEN.reduce((s, k) => s + k.fragen.length, 0);
     $("quiz-total").textContent = `${total} Fragen in ${QUIZ_KATEGORIEN.length} Kategorien`;
+  }
+
+  // Themenpakete (Englischunterricht) haben drei getrennte Fragen-Sets
+  const hasSets = (group) => QUIZ_KATEGORIEN.some((k) => k.gruppe === group && k.fragen.some((q) => q.n));
+  const curSet = () => ([1, 2, 3].includes(setup.set) ? setup.set : 1);
+
+  function setPicker(group) {
+    const row = document.createElement("div");
+    row.className = "quiz-set-row";
+    const label = document.createElement("span");
+    label.textContent = "Fragen-Set:";
+    row.appendChild(label);
+    for (const n of [1, 2, 3]) {
+      row.appendChild(makeChip(String(n), curSet() === n, () => { setup.set = n; save(STORE, setup); renderCats(); }));
+    }
+    const hint = document.createElement("small");
+    hint.textContent = `Jedes Set hat eigene Fragen – gilt für ${group}.`;
+    row.appendChild(hint);
+    return row;
   }
 
   function randomCats() {
@@ -167,7 +189,9 @@ const Quiz = (() => {
   // Eine Frage pro Stufe; zuletzt gespielte kommen erst später wieder
   function pickQuestions(cat, used) {
     return [1, 2, 3, 4, 5].map((s) => {
-      const pool = cat.fragen.filter((q) => q.s === s);
+      const all = cat.fragen.filter((q) => q.s === s);
+      const inSet = all.filter((q) => q.n === curSet());
+      const pool = inSet.length ? inSet : all;
       const fresh = pool.filter((q) => !used.has(qKey(cat.id, q)));
       return pick(fresh.length ? fresh : pool);
     });

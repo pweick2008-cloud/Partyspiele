@@ -68,6 +68,10 @@ for (const [id, name, gruppe] of KATEGORIEN) {
     if (q.bewertung) f.b = String(q.bewertung);
     if (q.emoji) f.e = String(q.emoji);
     if (q.rezept) f.r = q.rezept.map(String);
+    if (q.runde !== undefined) {
+      if (![1, 2, 3].includes(q.runde)) { bad("runde muss 1, 2 oder 3 sein"); continue; }
+      f.n = q.runde;
+    }
     fragen.push(f);
   }
   out.push(gruppe ? { id, name, gruppe, fragen } : { id, name, fragen });
@@ -78,7 +82,8 @@ const js = `"use strict";
 /* Fragen für die Quizwand – erzeugt mit „node tools/quiz-build.js“ aus quiz-fragen/*.json.
    Nicht von Hand ändern, sondern die JSON-Dateien bearbeiten.
    Felder: s = Stufe (1–5), f = Frage, a = Antwort, ak = ebenfalls richtig,
-   b = Hinweis zur Bewertung, e = Flaggen-Emoji, r = Crafting-Rezept (3×3). */
+   b = Hinweis zur Bewertung, e = Flaggen-Emoji, r = Crafting-Rezept (3×3),
+   n = Fragen-Set 1–3 (nur Themenpakete wie Englischunterricht). */
 const QUIZ_KATEGORIEN = ${JSON.stringify(out)};
 if (typeof module !== "undefined") module.exports = { QUIZ_KATEGORIEN };
 `;

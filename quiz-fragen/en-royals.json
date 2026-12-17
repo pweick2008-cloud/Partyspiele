@@ -1,350 +1,306 @@
 [
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "Who was Queen of the United Kingdom from 1952 to 2022?",
-    "antwort": "Elizabeth II",
-    "akzeptiert": [
-      "Queen Elizabeth",
-      "Elizabeth the Second",
-      "Elizabeth"
-    ],
+    "frage": "What do we call the son of a king or queen?",
+    "antwort": "prince",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "Who became King after Queen Elizabeth II died?",
-    "antwort": "Charles III",
+    "frage": "Which big cat, the 'king of the animals', appears on the royal coat of arms?",
+    "antwort": "lion",
     "akzeptiert": [
-      "King Charles",
-      "Charles"
+      "lions"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "In which London palace does the British monarch officially live?",
-    "antwort": "Buckingham Palace",
+    "frage": "Which famous film spy 'jumped' out of a helicopter with Queen Elizabeth II at the opening of the London 2012 Olympics?",
+    "antwort": "James Bond",
+    "akzeptiert": [
+      "Bond",
+      "007"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "What are the names of King Charles's two sons?",
-    "antwort": "William and Harry",
+    "frage": "What do we call the period of time during which a king or queen rules?",
+    "antwort": "reign",
     "akzeptiert": [
-      "Harry and William"
+      "the reign"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "Whom did Prince William marry in 2011?",
-    "antwort": "Kate Middleton",
+    "frage": "What was the first name of Queen Elizabeth II's only sister?",
+    "antwort": "Margaret",
     "akzeptiert": [
-      "Catherine Middleton",
-      "Kate",
-      "Catherine"
+      "Princess Margaret"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "Which American actress did Prince Harry marry in 2018?",
-    "antwort": "Meghan Markle",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "Which famous horse race near Windsor does the royal family attend every June?",
+    "antwort": "Royal Ascot",
     "akzeptiert": [
-      "Meghan"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+      "Ascot"
+    ]
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "What was the name of King Charles's first wife, who died in a car crash in Paris in 1997?",
-    "antwort": "Diana",
-    "akzeptiert": [
-      "Princess Diana",
-      "Lady Diana"
-    ],
+    "frage": "What is the one-word title of Prince Harry's memoir, published in 2023?",
+    "antwort": "Spare",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "In which London church was King Charles III crowned in 2023?",
-    "antwort": "Westminster Abbey",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the family name of the British royal family, chosen in 1917?",
-    "antwort": "Windsor",
+    "frage": "Which Norman king was crowned in Westminster Abbey on Christmas Day 1066?",
+    "antwort": "William the Conqueror",
     "akzeptiert": [
-      "House of Windsor"
+      "William I",
+      "William the First"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 5,
-    "frage": "Who is second in line to the throne, after Prince William?",
-    "antwort": "Prince George",
+    "frage": "Which special title is given to the monarch's eldest daughter and has been held by Princess Anne since 1987?",
+    "antwort": "Princess Royal",
     "akzeptiert": [
-      "George"
+      "the Princess Royal"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
+    "stufe": 5,
+    "frage": "What is the name of the King's official residence in Edinburgh?",
+    "antwort": "Palace of Holyroodhouse",
+    "akzeptiert": [
+      "Holyroodhouse",
+      "Holyrood Palace",
+      "Holyrood"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
     "stufe": 1,
-    "frage": "What does a king or queen wear on their head at a coronation?",
-    "antwort": "crown",
+    "frage": "What do we call a country that has a king or queen as head of state?",
+    "antwort": "monarchy",
+    "akzeptiert": [
+      "a monarchy",
+      "kingdom"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "What do we call the special chair a king or queen sits on?",
-    "antwort": "throne",
+    "frage": "On which day of the year is the King's speech to the nation broadcast on TV every year?",
+    "antwort": "Christmas Day",
+    "akzeptiert": [
+      "Christmas",
+      "25 December",
+      "December 25th"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
+    "stufe": 2,
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "According to legend, which black birds must always live at the Tower of London, or the kingdom will fall?",
+    "antwort": "ravens",
+    "akzeptiert": [
+      "raven"
+    ]
+  },
+  {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "What do we call the person who will become the next king or queen?",
+    "antwort": "heir",
+    "akzeptiert": [
+      "heir to the throne",
+      "the heir",
+      "heir apparent"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Prince Harry was given a royal title when he married Meghan in 2018: Duke of ___?",
+    "antwort": "Sussex",
+    "akzeptiert": [
+      "Duke of Sussex"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "What are the tall black fur hats worn by the King's Guards called?",
+    "antwort": "bearskin",
+    "akzeptiert": [
+      "bearskins",
+      "bearskin hat"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "At which Scottish university did Prince William and Kate meet as students?",
+    "antwort": "St Andrews",
+    "akzeptiert": [
+      "University of St Andrews",
+      "Saint Andrews"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "In which London cathedral did Prince Charles marry Lady Diana Spencer in 1981?",
+    "antwort": "St Paul's Cathedral",
+    "akzeptiert": [
+      "St Paul's",
+      "Saint Paul's Cathedral"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "Queen Elizabeth II's royal cypher on post boxes is 'EIIR'. For which Latin word does the 'R' stand?",
+    "antwort": "Regina",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. 'Royal' oder 'Rex' zählen nicht."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "In 1603, the King of Scotland also became King of England as James I. What was his Scottish regnal name?",
+    "antwort": "James VI",
+    "akzeptiert": [
+      "James the Sixth",
+      "James 6"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
     "stufe": 1,
-    "frage": "What do we call the daughter of a king or queen?",
-    "antwort": "princess",
+    "frage": "Which famous bear from Peru had tea and marmalade sandwiches with Queen Elizabeth II in a short film in 2022?",
+    "antwort": "Paddington",
+    "akzeptiert": [
+      "Paddington Bear"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 1,
-    "frage": "What do we call the wife of a king?",
-    "antwort": "queen",
+    "frage": "The King often rides to ceremonies in a vehicle pulled by horses. What is it called?",
+    "antwort": "carriage",
     "akzeptiert": [
-      "queen consort"
+      "coach",
+      "horse-drawn carriage",
+      "state coach"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 1,
-    "frage": "Which small dog breed with short legs was Queen Elizabeth II famous for?",
-    "antwort": "corgi",
-    "akzeptiert": [
-      "Welsh corgi",
-      "Pembroke Welsh corgi",
-      "corgis"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "Which colour are the jackets of the guards in front of Buckingham Palace?",
-    "antwort": "red",
-    "akzeptiert": [
-      "scarlet"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 2,
-    "frage": "What is the name of the ceremony at Buckingham Palace in which the old guards are replaced by new ones?",
-    "antwort": "Changing of the Guard",
+    "frage": "Which Netflix series tells the story of Queen Elizabeth II's life and reign?",
+    "antwort": "The Crown",
     "akzeptiert": [
-      "Changing the Guard"
+      "Crown"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 2,
-    "frage": "What do we call the ceremony in which a new king or queen is crowned?",
-    "antwort": "coronation",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "What was the name of Queen Elizabeth II's husband?",
-    "antwort": "Prince Philip",
+    "frage": "When women meet the King, they traditionally curtsy. What do men traditionally do?",
+    "antwort": "bow",
     "akzeptiert": [
-      "Philip",
-      "Phillip"
+      "they bow",
+      "bow their head"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 2,
-    "frage": "What is the first name of King Charles III's wife, Queen since 2022?",
-    "antwort": "Camilla",
-    "akzeptiert": [
-      "Queen Camilla"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "What is the name of the British national anthem since 2022?",
-    "antwort": "God Save the King",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Auch „God Save the Queen“ gilt als richtig (Name bis 2022)."
-  },
-  {
-    "stufe": 2,
-    "frage": "Which son of King Charles moved to California with his wife and children?",
-    "antwort": "Prince Harry",
-    "akzeptiert": [
-      "Harry"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 3,
-    "frage": "Which title has Prince William had since 2022 as heir to the throne?",
-    "antwort": "Prince of Wales",
+    "frage": "In which year was Queen Elizabeth II crowned in Westminster Abbey?",
+    "antwort": "1953",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 3,
-    "frage": "In which famous London fortress are the Crown Jewels kept?",
-    "antwort": "Tower of London",
+    "frage": "Which church leader traditionally crowns the British monarch?",
+    "antwort": "Archbishop of Canterbury",
     "akzeptiert": [
-      "the Tower"
+      "the Archbishop of Canterbury"
     ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. 'Bishop' allein zählt nicht."
   },
   {
-    "stufe": 3,
-    "frage": "Which castle west of London is the oldest and largest lived-in castle in the world and a home of the royal family?",
-    "antwort": "Windsor Castle",
-    "akzeptiert": [
-      "Windsor"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "How many children do Prince William and Kate have?",
-    "antwort": "3",
-    "akzeptiert": [
-      "three"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "What is the name of Prince William and Kate's only daughter?",
-    "antwort": "Charlotte",
-    "akzeptiert": [
-      "Princess Charlotte"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "Which queen ruled for over 60 years in the 19th century and gave her name to a whole era?",
-    "antwort": "Victoria",
-    "akzeptiert": [
-      "Queen Victoria"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 4,
-    "frage": "Which queen, a daughter of Henry VIII, ruled England from 1558 to 1603?",
-    "antwort": "Elizabeth I",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "Which daughter of Henry VIII, queen from 1553 to 1558, was nicknamed 'Bloody Mary'?",
+    "antwort": "Mary I",
     "akzeptiert": [
-      "Elizabeth the First",
-      "Elizabeth 1"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Die Ordnungszahl I ist wichtig – „Elizabeth II“ ist falsch."
+      "Mary",
+      "Mary Tudor",
+      "Mary the First"
+    ]
   },
   {
+    "runde": 3,
     "stufe": 4,
-    "frage": "What did people call the celebration in 2022 of Queen Elizabeth II's 70 years on the throne?",
-    "antwort": "Platinum Jubilee",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „Jubilee“ allein ist zu ungenau."
-  },
-  {
-    "stufe": 4,
-    "frage": "What is the first name of Prince Harry and Meghan's son, born in 2019?",
-    "antwort": "Archie",
+    "frage": "What was the name of the royal yacht that is now a museum ship in Edinburgh?",
+    "antwort": "Britannia",
     "akzeptiert": [
-      "Prince Archie"
+      "HMY Britannia",
+      "Royal Yacht Britannia"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 4,
-    "frage": "At which Scottish castle did Queen Elizabeth II die in 2022?",
-    "antwort": "Balmoral",
-    "akzeptiert": [
-      "Balmoral Castle"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "Queen Victoria married a German prince. What was his first name?",
-    "antwort": "Albert",
-    "akzeptiert": [
-      "Prince Albert"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "What is the name of Prince William and Kate's youngest son, born in 2018?",
-    "antwort": "Louis",
-    "akzeptiert": [
-      "Prince Louis"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 5,
-    "frage": "In which London palace did Princess Diana live after her divorce?",
-    "antwort": "Kensington Palace",
-    "akzeptiert": [
-      "Kensington"
-    ],
+    "frage": "Prince Philip was born a prince of two countries – Denmark and which other country?",
+    "antwort": "Greece",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 5,
-    "frage": "Which king gave up the throne in 1936 to marry the American Wallis Simpson?",
-    "antwort": "Edward VIII",
+    "frage": "Which estate, named after a county in south-west England, provides the income of the heir to the throne?",
+    "antwort": "Duchy of Cornwall",
     "akzeptiert": [
-      "Edward the Eighth",
-      "Edward 8",
-      "Edward"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Die Ordnungszahl ist nicht zwingend nötig."
-  },
-  {
-    "stufe": 5,
-    "frage": "Who was Queen Elizabeth II's father, the stammering king from the film 'The King's Speech'?",
-    "antwort": "George VI",
-    "akzeptiert": [
-      "George the Sixth",
-      "George 6",
-      "King George"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „George“ reicht."
-  },
-  {
-    "stufe": 5,
-    "frage": "At which royal estate in Norfolk does the royal family traditionally spend Christmas?",
-    "antwort": "Sandringham",
-    "akzeptiert": [
-      "Sandringham House",
-      "Sandringham Estate"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the name of the big military parade held every June for the King's official birthday?",
-    "antwort": "Trooping the Colour",
-    "akzeptiert": [
-      "Trooping the Color"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the first name of Prince Harry and Meghan's daughter, born in 2021?",
-    "antwort": "Lilibet",
-    "akzeptiert": [
-      "Lili",
-      "Lilibet Diana"
+      "Cornwall",
+      "the Duchy of Cornwall"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   }

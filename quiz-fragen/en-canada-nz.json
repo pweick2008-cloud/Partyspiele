@@ -1,323 +1,296 @@
 [
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "What is the capital of Canada?",
-    "antwort": "Ottawa",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "Which kind of leaf is shown on the Canadian flag?",
-    "antwort": "maple leaf",
+    "frage": "Which sweet syrup, made from the sap of a tree, is Canada famous for?",
+    "antwort": "maple syrup",
     "akzeptiert": [
       "maple"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 2,
-    "frage": "What are the indigenous people of New Zealand called?",
-    "antwort": "Māori",
-    "akzeptiert": [
-      "Maori"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "Which small flightless bird is a national symbol of New Zealand?",
-    "antwort": "kiwi",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "Which two official languages does Canada have?",
-    "antwort": "English and French",
-    "akzeptiert": [
-      "French and English"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "Which famous film trilogy about hobbits was filmed in New Zealand?",
-    "antwort": "The Lord of the Rings",
-    "akzeptiert": [
-      "Lord of the Rings"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "What is the capital of New Zealand?",
-    "antwort": "Wellington",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "In which Canadian province do most people speak French?",
-    "antwort": "Quebec",
-    "akzeptiert": [
-      "Québec"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the traditional Māori dance that New Zealand's rugby team performs before games?",
-    "antwort": "haka",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the name of Canada's northernmost territory, where many Inuit live?",
-    "antwort": "Nunavut",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 1,
     "stufe": 1,
-    "frage": "Which sport played on ice with sticks and a puck is the most popular sport in Canada?",
-    "antwort": "ice hockey",
+    "frage": "In which hemisphere – northern or southern – does New Zealand lie?",
+    "antwort": "Southern Hemisphere",
     "akzeptiert": [
-      "hockey"
+      "southern"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
+    "stufe": 2,
+    "frage": "What are the Indigenous people of the Arctic regions of Canada, who traditionally lived by hunting seals and whales, called?",
+    "antwort": "Inuit",
+    "akzeptiert": [
+      "Inuk"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. 'Eskimo' zählt nicht."
+  },
+  {
+    "runde": 1,
+    "stufe": 2,
+    "frage": "Which farm animal is New Zealand famous for, because there are several times more of them than people?",
+    "antwort": "sheep",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 1,
+    "stufe": 3,
+    "frage": "Which former central banker became Prime Minister of Canada in March 2025?",
+    "antwort": "Mark Carney",
+    "akzeptiert": [
+      "Carney"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 1,
+    "stufe": 3,
+    "frage": "Which young New Zealand singer had a worldwide hit with the song 'Royals' in 2013?",
+    "antwort": "Lorde",
+    "akzeptiert": [
+      "Ella Yelich-O'Connor"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 1,
+    "stufe": 4,
+    "frage": "What is the name of New Zealand's highest mountain (3,724 m) – give the English or the Māori name?",
+    "antwort": "Mount Cook",
+    "akzeptiert": [
+      "Aoraki",
+      "Aoraki / Mount Cook",
+      "Aoraki Mount Cook",
+      "Mt Cook"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 1,
+    "stufe": 4,
+    "frage": "In which year did Canada become a self-governing country through Confederation?",
+    "antwort": "1867",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 1,
+    "stufe": 5,
+    "frage": "What were the boarding schools called where Indigenous children in Canada were sent, often by force, to take away their language and culture?",
+    "antwort": "residential schools",
+    "akzeptiert": [
+      "residential school",
+      "Indian residential schools"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 1,
+    "stufe": 5,
+    "frage": "What is the Māori word for a New Zealander of European descent?",
+    "antwort": "Pākehā",
+    "akzeptiert": [
+      "Pakeha"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
     "stufe": 1,
-    "frage": "Which is the only country that shares a land border with Canada?",
-    "antwort": "USA",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "Which large brown bear, named after the grey tips of its fur, lives in the Canadian Rockies?",
+    "antwort": "grizzly bear",
     "akzeptiert": [
-      "United States",
-      "the US",
-      "America",
-      "United States of America"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+      "grizzly",
+      "brown bear"
+    ]
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "Which big country lies to the north-west of New Zealand, across the sea?",
-    "antwort": "Australia",
+    "frage": "Which country is the second-largest in the world by area, after Russia?",
+    "antwort": "Canada",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "In which Canadian province are Toronto and Ottawa?",
+    "antwort": "Ontario",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "What is the title of Canada's national anthem?",
+    "antwort": "O Canada",
+    "akzeptiert": [
+      "Oh Canada"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Which treaty was signed in 1840 between the British Crown and many Māori chiefs?",
+    "antwort": "Treaty of Waitangi",
+    "akzeptiert": [
+      "Waitangi",
+      "Te Tiriti o Waitangi"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Which Canadian ice hockey player, called 'The Great One', holds the NHL record for most goals and points?",
+    "antwort": "Wayne Gretzky",
+    "akzeptiert": [
+      "Gretzky"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "Who became Prime Minister of New Zealand in 2023?",
+    "antwort": "Christopher Luxon",
+    "akzeptiert": [
+      "Luxon",
+      "Chris Luxon"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "Besides First Nations and Inuit, which third group of Indigenous peoples, of mixed Indigenous and European ancestry, is officially recognised in Canada?",
+    "antwort": "Métis",
+    "akzeptiert": [
+      "Metis"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "Who was the first Prime Minister of Canada?",
+    "antwort": "John A. Macdonald",
+    "akzeptiert": [
+      "John Macdonald",
+      "Macdonald",
+      "Sir John A. Macdonald"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "What is the Māori word for a traditional meeting ground with a carved meeting house, the centre of community life?",
+    "antwort": "marae",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
     "stufe": 1,
-    "frage": "Which big white bear lives in the far north of Canada?",
-    "antwort": "polar bear",
+    "frage": "Which large animal with huge antlers, called 'elk' in Europe, lives in Canadian forests?",
+    "antwort": "moose",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 1,
-    "frage": "Which animal with a flat tail is the national animal of Canada?",
-    "antwort": "beaver",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "Which two colours does the Canadian flag have?",
-    "antwort": "red and white",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "Which ocean lies to the north of Canada?",
+    "antwort": "Arctic Ocean",
     "akzeptiert": [
-      "white and red"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+      "Arctic"
+    ]
   },
   {
+    "runde": 3,
     "stufe": 2,
-    "frage": "What is the largest city in Canada?",
-    "antwort": "Toronto",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+    "frage": "What is the general term for the Indigenous peoples of Canada who are neither Inuit nor Métis, such as the Cree or the Haida?",
+    "antwort": "First Nations",
+    "akzeptiert": [
+      "First Nation"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. 'Indians' zählt nicht."
   },
   {
+    "runde": 3,
     "stufe": 2,
-    "frage": "What is the nickname of New Zealand's national rugby team?",
-    "antwort": "All Blacks",
+    "frage": "Which tall tower in Toronto, finished in 1976, is a famous landmark of Canada?",
+    "antwort": "CN Tower",
     "akzeptiert": [
-      "the All Blacks"
+      "Canadian National Tower"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 2,
-    "frage": "What are the names of New Zealand's two main islands?",
-    "antwort": "North Island and South Island",
-    "akzeptiert": [
-      "South Island and North Island",
-      "North and South Island"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "What is the currency of Canada?",
-    "antwort": "Canadian dollar",
-    "akzeptiert": [
-      "dollar",
-      "CAD"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "Which ocean lies to the west of Canada?",
-    "antwort": "Pacific Ocean",
-    "akzeptiert": [
-      "Pacific"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "Which language do most people in New Zealand speak at home?",
-    "antwort": "English",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 3,
-    "frage": "What is the largest city in New Zealand?",
-    "antwort": "Auckland",
+    "frage": "In 1893, which country became the first self-governing country in which women could vote in national elections?",
+    "antwort": "New Zealand",
+    "akzeptiert": [
+      "NZ",
+      "Aotearoa"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 3,
-    "frage": "Which Canadian city hosted the 2010 Winter Olympics?",
-    "antwort": "Vancouver",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "Which mountain range runs through western Canada and the USA?",
-    "antwort": "Rocky Mountains",
+    "frage": "Which plant, a symbol of New Zealand, appears on the shirts of the All Blacks?",
+    "antwort": "silver fern",
     "akzeptiert": [
-      "Rockies",
-      "the Rockies"
+      "fern"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 3,
-    "frage": "What is Canada's national holiday on 1 July called?",
-    "antwort": "Canada Day",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "Which Canadian singer sang 'My Heart Will Go On' for the film 'Titanic'?",
-    "antwort": "Céline Dion",
-    "akzeptiert": [
-      "Celine Dion",
-      "Dion"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "What do the Māori call New Zealand – the 'land of the long white cloud'?",
-    "antwort": "Aotearoa",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 4,
-    "frage": "Which New Zealander was one of the first two men to climb Mount Everest in 1953?",
-    "antwort": "Edmund Hillary",
+    "frage": "Which huge bay in northern Canada is named after an English explorer who sailed there in 1610?",
+    "antwort": "Hudson Bay",
     "akzeptiert": [
-      "Hillary",
-      "Sir Edmund Hillary"
+      "Hudson's Bay"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 4,
-    "frage": "Which Canadian province lies on the Pacific coast?",
-    "antwort": "British Columbia",
+    "frage": "From which island region of the Pacific Ocean did the ancestors of the Māori sail to New Zealand in canoes?",
+    "antwort": "Polynesia",
     "akzeptiert": [
-      "BC"
+      "Eastern Polynesia",
+      "East Polynesia",
+      "Hawaiki"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 4,
-    "frage": "What is the largest city in the province of Quebec?",
-    "antwort": "Montreal",
-    "akzeptiert": [
-      "Montréal"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "Who was Prime Minister of Canada from 2015 to 2025?",
-    "antwort": "Justin Trudeau",
-    "akzeptiert": [
-      "Trudeau"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "What are the Royal Canadian Mounted Police, famous for their red uniforms, often called?",
-    "antwort": "Mounties",
-    "akzeptiert": [
-      "the Mounties",
-      "RCMP"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "How many provinces does Canada have?",
-    "antwort": "10",
-    "akzeptiert": [
-      "ten"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 5,
-    "frage": "What do Canadians call their one-dollar coin, which shows a bird?",
-    "antwort": "loonie",
+    "frage": "Which French explorer sailed up the St. Lawrence River in 1534–35 and claimed the land for France?",
+    "antwort": "Jacques Cartier",
     "akzeptiert": [
-      "loony"
+      "Cartier"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 5,
-    "frage": "Which woman was Prime Minister of New Zealand from 2017 to 2023?",
-    "antwort": "Jacinda Ardern",
+    "frage": "Which Canadian territory has Whitehorse as its capital and became famous for the Klondike gold rush?",
+    "antwort": "Yukon",
     "akzeptiert": [
-      "Ardern"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What was the name of the huge flightless bird that lived in New Zealand until the Māori hunted it to extinction?",
-    "antwort": "moa",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which sea lies between Australia and New Zealand?",
-    "antwort": "Tasman Sea",
-    "akzeptiert": [
-      "the Tasman"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which New Zealand city was badly damaged by an earthquake in 2011?",
-    "antwort": "Christchurch",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which British explorer sailed around and mapped New Zealand in 1769–70?",
-    "antwort": "James Cook",
-    "akzeptiert": [
-      "Captain Cook",
-      "Cook"
+      "Yukon Territory",
+      "the Yukon"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   }

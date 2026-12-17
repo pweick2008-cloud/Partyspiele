@@ -36,7 +36,7 @@ const PK_TYPES = ["w", "d", "p", "s"];
 
 const DEFAULTS = {
   ehesten: {},
-  quiz: { cats: [] },
+  quiz: { cats: [], set: 1 },
   partner: { types: ["w", "d", "p", "s"], rounds: 10, order: [] },
   summen: { genres: [], rounds: 3, time: 60 }
 };
@@ -184,7 +184,9 @@ function install(ctx) {
           return {
             id, name: cat.name,
             cells: [1, 2, 3, 4, 5].map((s, row) => {
-              const all = cat.fragen.filter((q) => q.s === s);
+              const stufe = cat.fragen.filter((q) => q.s === s);
+              const inSet = stufe.filter((q) => q.n === (st.set || 1));
+              const all = inSet.length ? inSet : stufe;
               const fresh = all.filter((q) => !used.has(key(id, q)));
               const q = pickOne(fresh.length ? fresh : all);
               used.add(key(id, q));
@@ -447,8 +449,10 @@ function install(ctx) {
       requireHost(lobby, me);
       if (lobby.game && lobby.game.phase !== "over") fail("Während des Spiels geht das nicht.");
       const pool = QUIZ_KATEGORIEN.filter(qzPlayable).map((k) => k.id);
-      const cats = (Array.isArray(msg.cats) ? msg.cats : []).filter((id, i, a) => pool.includes(id) && a.indexOf(id) === i).slice(0, QZ_CATS);
-      xs(lobby, "quiz").cats = cats;
+      const st = xs(lobby, "quiz");
+      if (Array.isArray(msg.cats)) st.cats = msg.cats.filter((id, i, a) => pool.includes(id) && a.indexOf(id) === i).slice(0, QZ_CATS);
+      // Fragen-Set 1–3 für Themenpakete (Englischunterricht)
+      if ([1, 2, 3].includes(msg.set)) st.set = msg.set;
       return lobby;
     }
   });

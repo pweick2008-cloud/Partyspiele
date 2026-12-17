@@ -334,6 +334,21 @@ const QzOnline = (() => {
         if (!on && chosen.length >= 10) return showToast("Es sind schon 10 Kategorien gewählt.");
         Online.send({ type: "qzSettings", cats: on ? chosen.filter((id) => id !== k.id) : [...chosen, k.id] });
       } : null));
+      // Am Ende eines Themenpakets mit Fragen-Sets: Auswahl 1 / 2 / 3
+      const next = playable[playable.indexOf(k) + 1];
+      if (group && (!next || next.gruppe !== group) && playable.some((x) => x.gruppe === group && x.fragen.some((q) => q.n))) {
+        const cur = (s.xSettings && s.xSettings.quiz && s.xSettings.quiz.set) || 1;
+        const row = document.createElement("div");
+        row.className = "quiz-set-row";
+        const label = document.createElement("span");
+        label.textContent = "Fragen-Set:";
+        row.appendChild(label);
+        for (const n of [1, 2, 3]) row.appendChild(makeChip(String(n), cur === n, host ? () => Online.send({ type: "qzSettings", set: n }) : null));
+        const hint = document.createElement("small");
+        hint.textContent = `Jedes Set hat eigene Fragen – gilt für ${group}.`;
+        row.appendChild(hint);
+        box.appendChild(row);
+      }
     }
     box.classList.toggle("static", !host);
     $("qz-orandom").hidden = !host;

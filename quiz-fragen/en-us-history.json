@@ -1,339 +1,290 @@
 [
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "Who was the first President of the United States?",
-    "antwort": "George Washington",
+    "frage": "What is the name of the US capital, which is named after the first president?",
+    "antwort": "Washington, D.C.",
     "akzeptiert": [
-      "Washington"
+      "Washington",
+      "Washington DC"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "In which year did Christopher Columbus first reach America?",
-    "antwort": "1492",
+    "frage": "Which American astronaut was the first person to walk on the Moon in 1969?",
+    "antwort": "Neil Armstrong",
+    "akzeptiert": [
+      "Armstrong"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "On which date do Americans celebrate Independence Day?",
-    "antwort": "July 4th",
-    "akzeptiert": [
-      "4th of July",
-      "4 July",
-      "July 4",
-      "Fourth of July"
-    ],
+    "frage": "What do we call the period of tension between the USA and the Soviet Union from about 1945 to 1991?",
+    "antwort": "Cold War",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "Which ship brought the Pilgrims to America in 1620?",
-    "antwort": "Mayflower",
+    "frage": "Which Founding Father, famous for his experiments with electricity and a kite, appears on the 100-dollar bill?",
+    "antwort": "Benjamin Franklin",
     "akzeptiert": [
-      "the Mayflower"
+      "Franklin",
+      "Ben Franklin"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "Which civil rights leader gave the famous 'I Have a Dream' speech in 1963?",
-    "antwort": "Martin Luther King Jr.",
+    "frage": "Which US president resigned in 1974 because of the Watergate scandal?",
+    "antwort": "Richard Nixon",
     "akzeptiert": [
-      "Martin Luther King",
-      "MLK"
+      "Nixon"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "Which president led the North in the Civil War and ended slavery?",
-    "antwort": "Abraham Lincoln",
+    "frage": "Which island in New York Harbor was the main entry station for millions of immigrants from 1892 on?",
+    "antwort": "Ellis Island",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 1,
+    "stufe": 4,
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "What was the name of the US space programme that landed the first people on the Moon?",
+    "antwort": "Apollo",
     "akzeptiert": [
-      "Lincoln"
+      "Apollo program",
+      "Apollo programme",
+      "Apollo 11"
+    ]
+  },
+  {
+    "runde": 1,
+    "stufe": 4,
+    "frage": "What do we call the area of the Great Plains that was hit by terrible dust storms in the 1930s?",
+    "antwort": "Dust Bowl",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 1,
+    "stufe": 5,
+    "frage": "What do we call the forced removal of the Cherokee and other Native American nations to 'Indian Territory' in the 1830s, during which thousands died?",
+    "antwort": "Trail of Tears",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 1,
+    "stufe": 5,
+    "frage": "Which actor shot Abraham Lincoln at Ford's Theatre in Washington in 1865?",
+    "antwort": "John Wilkes Booth",
+    "akzeptiert": [
+      "Booth",
+      "Wilkes Booth"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 4,
-    "frage": "Which African American woman refused to give up her bus seat in Montgomery in 1955?",
-    "antwort": "Rosa Parks",
-    "akzeptiert": [
-      "Parks"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "What do we call the protest in 1773 when colonists threw British tea into Boston Harbor?",
-    "antwort": "Boston Tea Party",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "In which city was President John F. Kennedy shot in 1963?",
-    "antwort": "Dallas",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "With which deal did the USA buy a huge area of land from France in 1803 and double its size?",
-    "antwort": "Louisiana Purchase",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 2,
     "stufe": 1,
-    "frage": "What is the name of the famous statue in New York harbour that France gave to the USA?",
-    "antwort": "Statue of Liberty",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "Which bird of prey is the national bird of the USA?",
+    "antwort": "bald eagle",
     "akzeptiert": [
-      "Lady Liberty"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+      "eagle",
+      "American eagle"
+    ]
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "From which country did the American colonies win their independence?",
-    "antwort": "Great Britain",
+    "frage": "How many stars are on the US flag today?",
+    "antwort": "50",
     "akzeptiert": [
-      "Britain",
-      "England",
-      "the United Kingdom",
-      "UK"
+      "fifty"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "In which Southeast Asian country did the USA fight a long and controversial war in the 1960s and early 1970s?",
+    "antwort": "Vietnam",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "Which American brothers made the first powered aeroplane flight in 1903?",
+    "antwort": "Wright brothers",
+    "akzeptiert": [
+      "Orville and Wilbur Wright",
+      "the Wrights",
+      "Wright"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Which US state did the USA buy from Russia in 1867?",
+    "antwort": "Alaska",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "Which US president said 'Ich bin ein Berliner' in a famous speech in West Berlin in 1963?",
+    "antwort": "John F. Kennedy",
+    "akzeptiert": [
+      "Kennedy",
+      "JFK"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "What was the name of the American programme that helped rebuild Western Europe, including West Germany, after World War II?",
+    "antwort": "Marshall Plan",
+    "akzeptiert": [
+      "European Recovery Program"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "Which silversmith from Boston made a famous 'midnight ride' in 1775 to warn colonists that British troops were coming?",
+    "antwort": "Paul Revere",
+    "akzeptiert": [
+      "Revere"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "Which 1954 Supreme Court decision declared racial segregation in public schools unconstitutional?",
+    "antwort": "Brown v. Board of Education",
+    "akzeptiert": [
+      "Brown versus Board of Education",
+      "Brown v Board"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "Which law of 1862 gave settlers 160 acres of land in the West for free if they lived on it and farmed it?",
+    "antwort": "Homestead Act",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
     "stufe": 1,
-    "frage": "What do we call the people who lived in America before the Europeans arrived?",
-    "antwort": "Native Americans",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "Which national holiday do Americans celebrate on the 4th of July?",
+    "antwort": "Independence Day",
     "akzeptiert": [
-      "American Indians",
-      "Indians",
-      "First Nations",
-      "Indigenous peoples"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+      "Fourth of July",
+      "4th of July"
+    ]
   },
   {
+    "runde": 3,
     "stufe": 1,
-    "frage": "In which US city were the Twin Towers destroyed on 11 September 2001?",
-    "antwort": "New York",
+    "frage": "Who was the first African American president of the United States?",
+    "antwort": "Barack Obama",
     "akzeptiert": [
-      "New York City",
-      "NYC"
+      "Obama"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 1,
-    "frage": "Which holiday on the fourth Thursday in November remembers the Pilgrims' harvest feast?",
-    "antwort": "Thanksgiving",
-    "akzeptiert": [
-      "Thanksgiving Day"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "What do we call the cattle herders on horseback who became a symbol of the American West?",
-    "antwort": "cowboys",
-    "akzeptiert": [
-      "cowboy",
-      "cowhands"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 2,
-    "frage": "How many British colonies declared their independence in 1776?",
-    "antwort": "13",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "Which American inventor developed a practical light bulb and the phonograph?",
+    "antwort": "Thomas Edison",
     "akzeptiert": [
-      "thirteen"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+      "Edison"
+    ]
   },
   {
+    "runde": 3,
     "stufe": 2,
-    "frage": "Which famous document did the American colonies sign on 4 July 1776?",
-    "antwort": "Declaration of Independence",
+    "frage": "Which US naval base in Hawaii did Japan attack on 7 December 1941, bringing the USA into World War II?",
+    "antwort": "Pearl Harbor",
     "akzeptiert": [
-      "the Declaration of Independence"
+      "Pearl Harbour"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 2,
-    "frage": "Which war did the North and the South fight against each other from 1861 to 1865?",
-    "antwort": "Civil War",
-    "akzeptiert": [
-      "American Civil War",
-      "the Civil War"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "What did thousands of people hope to find in California in 1849?",
-    "antwort": "gold",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "Which crop did enslaved people mainly have to pick on plantations in the South?",
-    "antwort": "cotton",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "What is the name of the US space agency, founded in 1958?",
-    "antwort": "NASA",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 3,
-    "frage": "What do we call the severe economic crisis in the USA in the 1930s?",
-    "antwort": "Great Depression",
-    "akzeptiert": [
-      "the Depression"
-    ],
+    "frage": "What do we call the 1962 conflict in which the USA and the Soviet Union came close to nuclear war over Soviet missiles on an island near Florida?",
+    "antwort": "Cuban Missile Crisis",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 3,
-    "frage": "What do we call the time in the 1920s when alcohol was banned in the USA?",
-    "antwort": "Prohibition",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "What is the name of the national anthem of the USA?",
-    "antwort": "The Star-Spangled Banner",
+    "frage": "Which American industrialist introduced the moving assembly line in 1913 to build the Model T car?",
+    "antwort": "Henry Ford",
     "akzeptiert": [
-      "Star Spangled Banner"
+      "Ford"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 3,
-    "frage": "What do we call the American frontier in the 19th century, famous for sheriffs, outlaws and gunfights?",
-    "antwort": "Wild West",
-    "akzeptiert": [
-      "the Wild West",
-      "Old West"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "What do we call the movement of the 1950s and 60s that fought for equal rights for African Americans?",
-    "antwort": "Civil Rights Movement",
-    "akzeptiert": [
-      "civil rights"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "What do we call the competition between the USA and the Soviet Union to be first in space and on the Moon?",
-    "antwort": "Space Race",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 4,
-    "frage": "Who wrote most of the Declaration of Independence and later became the third president?",
-    "antwort": "Thomas Jefferson",
-    "akzeptiert": [
-      "Jefferson"
-    ],
+    "frage": "What do we call the 19th-century belief that Americans had a God-given right to expand across the continent to the Pacific?",
+    "antwort": "Manifest Destiny",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 4,
-    "frage": "In which city was the Declaration of Independence signed?",
-    "antwort": "Philadelphia",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "Which famous document of 1787 begins with the words 'We the People'?",
-    "antwort": "US Constitution",
+    "frage": "Which general commanded the main army of the Confederacy in the Civil War?",
+    "antwort": "Robert E. Lee",
     "akzeptiert": [
-      "Constitution",
-      "the Constitution",
-      "United States Constitution"
+      "Lee",
+      "General Lee",
+      "Robert Lee"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 4,
-    "frage": "What was the secret network called that helped enslaved people escape to the North?",
-    "antwort": "Underground Railroad",
+    "runde": 3,
+    "stufe": 5,
+    "frage": "Which US commander and his soldiers were all killed by Lakota and Cheyenne warriors at the Battle of the Little Bighorn in 1876?",
+    "antwort": "George Armstrong Custer",
     "akzeptiert": [
-      "Underground Railway"
+      "Custer",
+      "General Custer"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 4,
-    "frage": "Which Native American woman, famous from a Disney film, married the English settler John Rolfe?",
-    "antwort": "Pocahontas",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "Which American woman became the first woman to fly solo across the Atlantic in 1932?",
-    "antwort": "Amelia Earhart",
+    "runde": 3,
+    "stufe": 5,
+    "frage": "Which woman wrote the anti-slavery novel 'Uncle Tom's Cabin' (1852)?",
+    "antwort": "Harriet Beecher Stowe",
     "akzeptiert": [
-      "Earhart"
+      "Stowe",
+      "Beecher Stowe"
     ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which president introduced the 'New Deal' to fight the Great Depression?",
-    "antwort": "Franklin D. Roosevelt",
-    "akzeptiert": [
-      "Roosevelt",
-      "FDR",
-      "Franklin Roosevelt"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Theodore Roosevelt ist falsch; nur „Roosevelt“ reicht."
-  },
-  {
-    "stufe": 5,
-    "frage": "What was the name of the first permanent English settlement in America, founded in Virginia in 1607?",
-    "antwort": "Jamestown",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which civil rights activist used the slogan 'by any means necessary'?",
-    "antwort": "Malcolm X",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which famous Chicago gangster made a fortune selling illegal alcohol in the 1920s?",
-    "antwort": "Al Capone",
-    "akzeptiert": [
-      "Capone"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which short speech did Abraham Lincoln give in 1863 at a battlefield in Pennsylvania?",
-    "antwort": "Gettysburg Address",
-    "akzeptiert": [
-      "Gettysburg speech",
-      "Gettysburg"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "Which US city was largely destroyed by an earthquake and fire in 1906?",
-    "antwort": "San Francisco",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   }
 ]

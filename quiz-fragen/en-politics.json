@@ -1,358 +1,270 @@
 [
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "Which politician lives at 10 Downing Street?",
-    "antwort": "the Prime Minister",
+    "frage": "Who was the Prime Minister of the United Kingdom at the end of 2025?",
+    "antwort": "Keir Starmer",
     "akzeptiert": [
-      "Prime Minister",
-      "the British Prime Minister",
-      "PM"
+      "Starmer",
+      "Sir Keir Starmer"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "In which building does the US President live and work?",
-    "antwort": "the White House",
+    "frage": "Who became President of the USA in January 2025?",
+    "antwort": "Donald Trump",
     "akzeptiert": [
-      "White House"
+      "Trump"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "What are the two main political parties in the USA?",
-    "antwort": "Democrats and Republicans",
-    "akzeptiert": [
-      "Republicans and Democrats",
-      "Democratic and Republican Party"
-    ],
+    "frage": "Which colour is traditionally linked with the British Labour Party?",
+    "antwort": "red",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "Who is the head of state of the United Kingdom?",
-    "antwort": "the King",
-    "akzeptiert": [
-      "the monarch",
-      "King Charles",
-      "Charles III"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Gemeint ist der König bzw. die Monarchin, nicht der Premierminister."
+    "frage": "Which animal is the symbol of the US Democratic Party?",
+    "antwort": "donkey",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "How many years is one term of the US President?",
-    "antwort": "4",
+    "frage": "Who has been Vice President of the USA since January 2025?",
+    "antwort": "JD Vance",
     "akzeptiert": [
-      "four"
+      "Vance",
+      "J.D. Vance"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "What are the two houses of the British Parliament?",
-    "antwort": "House of Commons and House of Lords",
-    "akzeptiert": [
-      "the Commons and the Lords"
-    ],
+    "frage": "How many MPs (Members of Parliament) sit in the House of Commons?",
+    "antwort": "650",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "What are the two chambers of the US Congress?",
-    "antwort": "the Senate and the House of Representatives",
+    "frage": "How many years is the term of a US senator?",
+    "antwort": "6",
     "akzeptiert": [
-      "Senate and House of Representatives",
-      "House and Senate"
+      "six"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "What do we call a system in which a king or queen is head of state, but Parliament makes the laws?",
-    "antwort": "constitutional monarchy",
+    "frage": "Who was the British Chancellor of the Exchequer (finance minister) at the end of 2025?",
+    "antwort": "Rachel Reeves",
     "akzeptiert": [
-      "parliamentary monarchy"
+      "Reeves"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 5,
-    "frage": "How many senators does each US state have?",
-    "antwort": "2",
+    "frage": "What is the Welsh name of the parliament of Wales?",
+    "antwort": "Senedd",
     "akzeptiert": [
-      "two"
+      "Senedd Cymru"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 5,
-    "frage": "What is the name of the group of people who formally elect the US President?",
-    "antwort": "Electoral College",
+    "frage": "How many electoral votes does a candidate need to win the US presidency?",
+    "antwort": "270",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "What do we call a system of government in which the people choose their leaders in free elections?",
-    "antwort": "democracy",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "Which party does British Prime Minister Keir Starmer lead?",
+    "antwort": "Labour",
+    "akzeptiert": [
+      "Labour Party",
+      "the Labour Party"
+    ]
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "What does 'UK' stand for?",
-    "antwort": "United Kingdom",
-    "akzeptiert": [
-      "the United Kingdom"
-    ],
+    "frage": "What do we call a person who casts a vote in an election?",
+    "antwort": "voter",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 1,
-    "frage": "What does 'UN' stand for?",
-    "antwort": "United Nations",
-    "akzeptiert": [
-      "the United Nations"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "What does 'USA' stand for?",
-    "antwort": "United States of America",
-    "akzeptiert": [
-      "the United States of America"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "What do we call the vote in which citizens choose their politicians?",
-    "antwort": "election",
-    "akzeptiert": [
-      "elections",
-      "general election"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "What is the name of the plane that carries the US President?",
-    "antwort": "Air Force One",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 2,
     "stufe": 2,
-    "frage": "In which London building does the British Parliament meet?",
-    "antwort": "Houses of Parliament",
+    "frage": "What do we call a vote in which all citizens decide directly on one single question, like Brexit in 2016?",
+    "antwort": "referendum",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "What is the maximum number of years one person can be elected to serve as US President?",
+    "antwort": "8",
     "akzeptiert": [
-      "Palace of Westminster",
-      "Westminster",
-      "Parliament"
+      "eight"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 2,
-    "frage": "What is the wife of the US President usually called?",
-    "antwort": "First Lady",
-    "akzeptiert": [
-      "the First Lady"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "From what age can people vote in UK general elections and US presidential elections?",
-    "antwort": "18",
-    "akzeptiert": [
-      "eighteen"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "In British politics, what does 'MP' stand for?",
-    "antwort": "Member of Parliament",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "What is the name of the oval-shaped room where the US President works?",
-    "antwort": "Oval Office",
-    "akzeptiert": [
-      "the Oval Office"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 2,
-    "frage": "Who is the head of state of the USA?",
-    "antwort": "the President",
-    "akzeptiert": [
-      "President",
-      "the US President"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Gemeint ist das Amt; ein konkreter Name ist nicht gefragt."
-  },
-  {
+    "runde": 2,
     "stufe": 3,
-    "frage": "Which animal is the symbol of the US Republican Party?",
-    "antwort": "elephant",
+    "frage": "Who has been the leader of the Conservative Party since November 2024?",
+    "antwort": "Kemi Badenoch",
+    "akzeptiert": [
+      "Badenoch"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
     "stufe": 3,
-    "frage": "What are the two biggest political parties in the UK?",
-    "antwort": "Labour and the Conservatives",
+    "frage": "Who is the leader of the party Reform UK?",
+    "antwort": "Nigel Farage",
     "akzeptiert": [
-      "Conservatives and Labour",
-      "Labour and Conservative",
-      "Tories and Labour"
+      "Farage"
     ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Beide müssen genannt sein; „Tories“ zählt für die Conservatives."
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "Who was the Speaker of the US House of Representatives at the end of 2025?",
+    "antwort": "Mike Johnson",
+    "akzeptiert": [
+      "Johnson"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "What is the weekly session called in which MPs can ask the Prime Minister questions in the House of Commons?",
+    "antwort": "Prime Minister's Questions",
+    "akzeptiert": [
+      "PMQs",
+      "PMQ"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "The British constitution is not written down in one single document. What adjective describes this kind of constitution?",
+    "antwort": "uncodified",
+    "akzeptiert": [
+      "unwritten"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "What do we call drawing the borders of electoral districts in a way that gives one party an unfair advantage?",
+    "antwort": "gerrymandering",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
+    "stufe": 1,
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "To which party does US President Donald Trump belong?",
+    "antwort": "Republican Party",
+    "akzeptiert": [
+      "Republicans",
+      "Republican",
+      "GOP"
+    ]
+  },
+  {
+    "runde": 3,
+    "stufe": 1,
+    "frage": "In which month are US presidential elections held?",
+    "antwort": "November",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
+    "stufe": 2,
+    "frage": "What does SNP, the name of a big party in Scotland, stand for?",
+    "antwort": "Scottish National Party",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
+    "stufe": 2,
+    "frage": "In which year was the last UK general election before 2026?",
+    "antwort": "2024",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
     "stufe": 3,
-    "frage": "In which US city are the headquarters of the United Nations?",
-    "antwort": "New York",
-    "akzeptiert": [
-      "New York City",
-      "NYC"
-    ],
+    "frage": "How many members does the US House of Representatives have?",
+    "antwort": "435",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 3,
-    "frage": "What is the name of the building in Washington, D.C. where the US Congress meets?",
-    "antwort": "the Capitol",
+    "frage": "Which party came third in the number of seats in the 2024 UK general election?",
+    "antwort": "Liberal Democrats",
     "akzeptiert": [
-      "Capitol",
-      "Capitol Building",
-      "United States Capitol"
+      "Lib Dems",
+      "Lib Dem"
     ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „Capital“ als Tippfehler ist okay."
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 3,
-    "frage": "Who takes over if the US President dies or cannot do the job?",
-    "antwort": "the Vice President",
-    "akzeptiert": [
-      "Vice President",
-      "VP"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Gemeint ist das Amt; ein konkreter Name ist nicht gefragt."
-  },
-  {
+    "runde": 3,
     "stufe": 4,
-    "frage": "What is the nickname of the British Conservative Party?",
-    "antwort": "Tories",
-    "akzeptiert": [
-      "the Tories",
-      "Tory Party"
-    ],
+    "frage": "What do we call a parliament in which no single party has an overall majority?",
+    "antwort": "hung parliament",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 4,
-    "frage": "Which important US document begins with the words 'We the People'?",
-    "antwort": "Constitution",
+    "frage": "Who became US Secretary of State (foreign minister) in January 2025?",
+    "antwort": "Marco Rubio",
     "akzeptiert": [
-      "the US Constitution",
-      "the Constitution"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „Declaration of Independence“ ist falsch."
-  },
-  {
-    "stufe": 4,
-    "frage": "What do we call the group of the most important ministers in the British or US government?",
-    "antwort": "Cabinet",
-    "akzeptiert": [
-      "the Cabinet"
+      "Rubio"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 4,
-    "frage": "What do we call the US President's right to reject a law passed by Congress?",
-    "antwort": "veto",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "What is the title of the person who leads debates in the House of Commons and shouts 'Order!'?",
-    "antwort": "Speaker",
-    "akzeptiert": [
-      "the Speaker",
-      "Speaker of the House"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "How old must a person be at least to become President of the USA?",
-    "antwort": "35",
-    "akzeptiert": [
-      "thirty-five",
-      "thirty five"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 5,
-    "frage": "What are the first ten amendments to the US Constitution called?",
-    "antwort": "Bill of Rights",
+    "frage": "What is the name of the process in which the US House of Representatives formally accuses a president of serious wrongdoing?",
+    "antwort": "impeachment",
     "akzeptiert": [
-      "the Bill of Rights"
+      "impeach"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 5,
-    "frage": "What is the name of the yearly speech in which the US President speaks to Congress about the country?",
-    "antwort": "State of the Union",
-    "akzeptiert": [
-      "State of the Union Address"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What do we call the US elections that take place in the middle of a President's four-year term?",
-    "antwort": "midterms",
-    "akzeptiert": [
-      "midterm elections",
-      "midterm election"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the name of the British voting system in which only the candidate with the most votes in each constituency wins?",
-    "antwort": "first past the post",
-    "akzeptiert": [
-      "first-past-the-post",
-      "FPTP"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „majority vote“ allein ist zu ungenau."
-  },
-  {
-    "stufe": 5,
-    "frage": "How many judges sit on the US Supreme Court?",
-    "antwort": "9",
-    "akzeptiert": [
-      "nine"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What do we call a US state where Democrats and Republicans have about the same support, so it can decide the election?",
-    "antwort": "swing state",
-    "akzeptiert": [
-      "battleground state",
-      "purple state"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+    "frage": "What is the principle called that divides government power into legislative, executive and judicial branches?",
+    "antwort": "separation of powers",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „Checks and balances“ zählt nicht."
   }
 ]

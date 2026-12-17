@@ -1,310 +1,282 @@
 [
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "What is the English word for „Schmetterling“?",
-    "antwort": "butterfly",
+    "frage": "What is the opposite of 'cheap'?",
+    "antwort": "expensive",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 1,
-    "frage": "What is the English word for „Kühlschrank“?",
-    "antwort": "fridge",
-    "akzeptiert": [
-      "refrigerator"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "What is the English word for „Zahnbürste“?",
+    "antwort": "toothbrush"
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "What is the English word for „Umwelt“?",
-    "antwort": "environment",
+    "frage": "What is the English word for „Wolke“?",
+    "antwort": "cloud",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 2,
-    "frage": "Someone sneezes. What do you say in English?",
-    "antwort": "Bless you!",
+    "frage": "Which word means 'a person who writes books'?",
+    "antwort": "author",
     "akzeptiert": [
-      "Bless you",
-      "God bless you"
+      "writer",
+      "novelist"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "What is the English word for „Nachhaltigkeit“?",
-    "antwort": "sustainability",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+    "frage": "False friend: „Chef“ does NOT mean 'chef' (Koch). What is the right English word for your „Chef“ at work?",
+    "antwort": "boss",
+    "akzeptiert": [
+      "manager",
+      "supervisor"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „chef“ zählt nicht."
   },
   {
+    "runde": 1,
     "stufe": 3,
-    "frage": "What do British people call a „Handy“?",
-    "antwort": "mobile phone",
+    "frage": "Which verb starting with 'r' means 'to make something smaller or less', e.g. CO2 emissions?",
+    "antwort": "reduce",
     "akzeptiert": [
-      "mobile"
+      "lower"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "What is the English word for „Gleichberechtigung“?",
-    "antwort": "equality",
-    "akzeptiert": [
-      "equal rights"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+    "frage": "False friend: „sensibel“ does NOT mean 'sensible'. What is the right English word for „sensibel“?",
+    "antwort": "sensitive",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „sensible“ zählt nicht."
   },
   {
+    "runde": 1,
     "stufe": 4,
-    "frage": "What is the English word for „Vorurteil“?",
-    "antwort": "prejudice",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the English word for „Zuverlässigkeit“?",
-    "antwort": "reliability",
+    "frage": "Which word means 'a person who has been forced to leave their country because of war or persecution'?",
+    "antwort": "refugee",
     "akzeptiert": [
-      "dependability"
+      "asylum seeker"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
     "stufe": 5,
-    "frage": "What is the English word for „Verantwortung“?",
-    "antwort": "responsibility",
+    "frage": "What is the English word for „Umweltverschmutzung“?",
+    "antwort": "pollution",
+    "akzeptiert": [
+      "environmental pollution"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 1,
+    "stufe": 5,
+    "frage": "Which adjective describes a person who can speak two languages fluently?",
+    "antwort": "bilingual",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
     "stufe": 1,
-    "frage": "What is the English word for „Regenschirm“?",
-    "antwort": "umbrella",
+    "frage": "What is the opposite of 'early'?",
+    "antwort": "late",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
     "stufe": 1,
-    "frage": "What is the English word for „Erdbeere“?",
-    "antwort": "strawberry",
+    "frage": "What is the English word for „Pferd“?",
+    "antwort": "horse",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "What is the English word for „Spinne“?",
+    "antwort": "spider",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 2,
+    "frage": "Which word means 'a doctor who treats sick animals'?",
+    "antwort": "vet",
+    "akzeptiert": [
+      "veterinarian",
+      "veterinary surgeon"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "False friend: „Gift“ does NOT mean 'gift'. What is the right English word for „Gift“?",
+    "antwort": "poison",
+    "akzeptiert": [
+      "venom",
+      "toxin"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „gift“ (= Geschenk) zählt nicht."
+  },
+  {
+    "runde": 2,
+    "stufe": 3,
+    "frage": "What is the opposite of 'generous'?",
+    "antwort": "mean",
+    "akzeptiert": [
+      "stingy",
+      "selfish",
+      "greedy",
+      "tight-fisted"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "frage": "False friend: „aktuell“ does NOT mean 'actual'. What is the right English word for „aktuell“?",
+    "antwort": "current",
+    "akzeptiert": [
+      "up-to-date",
+      "topical",
+      "recent"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „actual“ zählt nicht."
+  },
+  {
+    "runde": 2,
+    "stufe": 4,
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal.",
+    "frage": "Which word means 'money that people and companies must pay to the government, e.g. on their income'?",
+    "antwort": "tax",
+    "akzeptiert": [
+      "taxes"
+    ]
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "What is the English word for „Wahlbeteiligung“?",
+    "antwort": "turnout",
+    "akzeptiert": [
+      "voter turnout"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 2,
+    "stufe": 5,
+    "frage": "Which word means 'a fixed, oversimplified idea about what a group of people is like'?",
+    "antwort": "stereotype",
+    "akzeptiert": [
+      "cliché",
+      "cliche"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+  },
+  {
+    "runde": 3,
     "stufe": 1,
-    "frage": "What is the English word for „Flugzeug“?",
-    "antwort": "plane",
-    "akzeptiert": [
-      "airplane",
-      "aeroplane",
-      "aircraft"
-    ],
+    "frage": "What is the opposite of 'hot'?",
+    "antwort": "cold",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 1,
-    "frage": "What is the English word for „Frühstück“?",
-    "antwort": "breakfast",
+    "frage": "What is the English word for „Fenster“?",
+    "antwort": "window",
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 1,
-    "frage": "What is the English word for „Schlüssel“?",
-    "antwort": "key",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 1,
-    "frage": "What is the English word for „Geburtstag“?",
-    "antwort": "birthday",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 2,
-    "frage": "What is the English word for „Hausaufgaben“?",
-    "antwort": "homework",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „housework“ ist falsch (das ist Hausarbeit)."
+    "frage": "What is the English word for „Wald“?",
+    "antwort": "forest",
+    "akzeptiert": [
+      "woods",
+      "wood"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
+    "runde": 3,
     "stufe": 2,
-    "frage": "What is the English word for „Bücherei“?",
-    "antwort": "library",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „bookshop“/„bookstore“ ist falsch, das ist eine Buchhandlung."
-  },
-  {
-    "stufe": 2,
-    "frage": "What is the English word for „Eichhörnchen“?",
-    "antwort": "squirrel",
+    "frage": "What is the opposite of 'dangerous'?",
+    "antwort": "safe",
+    "akzeptiert": [
+      "harmless"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 2,
-    "frage": "What is the English word for „Schildkröte“?",
-    "antwort": "turtle",
-    "akzeptiert": [
-      "tortoise"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „turtle“ und „tortoise“ zählen beide."
-  },
-  {
-    "stufe": 2,
-    "frage": "What do Americans call „Pommes frites“?",
-    "antwort": "French fries",
-    "akzeptiert": [
-      "fries"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Das britische „chips“ ist hier nicht gemeint."
-  },
-  {
-    "stufe": 2,
-    "frage": "What is the English word for „Gehirn“?",
-    "antwort": "brain",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 3,
-    "frage": "What is the English word for „Schornstein“?",
-    "antwort": "chimney",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+    "frage": "False friend: „also“ does NOT mean 'also'. What is the right English word for „also“ (e.g. „Also, was machen wir?“)?",
+    "antwort": "so",
+    "akzeptiert": [
+      "well",
+      "therefore"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „also“ (= auch) zählt nicht."
   },
   {
+    "runde": 3,
     "stufe": 3,
-    "frage": "What do Americans call a „lift“ (Aufzug)?",
-    "antwort": "elevator",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "What is the English word for „Glühbirne“?",
-    "antwort": "light bulb",
+    "frage": "What is the English word for „Wissenschaftler“?",
+    "antwort": "scientist",
     "akzeptiert": [
-      "lightbulb",
-      "bulb"
+      "researcher"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 3,
-    "frage": "What is the English word for „Krankenwagen“?",
-    "antwort": "ambulance",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 3,
-    "frage": "False friend: „bekommen“ does NOT mean 'become'. What is the right English word for „bekommen“?",
-    "antwort": "get",
-    "akzeptiert": [
-      "receive",
-      "obtain"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „get“, „receive“ und „obtain“ zählen; „become“ ist falsch."
-  },
-  {
-    "stufe": 3,
-    "frage": "What is the English word for „Wettbewerb“?",
-    "antwort": "competition",
-    "akzeptiert": [
-      "contest"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
+    "runde": 3,
     "stufe": 4,
-    "frage": "What is the English word for „Gewissen“?",
-    "antwort": "conscience",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „conscious“/„consciousness“ ist falsch (das heißt bewusst/Bewusstsein)."
+    "frage": "False friend: „Rente“ does NOT mean 'rent'. What is the right English word for „Rente“?",
+    "antwort": "pension",
+    "akzeptiert": [
+      "retirement"
+    ],
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „rent“ (= Miete) zählt nicht."
   },
   {
+    "runde": 3,
     "stufe": 4,
-    "frage": "What is the English word for „Erfahrung“?",
-    "antwort": "experience",
+    "frage": "Which word means 'the process by which the world's economies and cultures become more and more connected'?",
+    "antwort": "globalisation",
+    "akzeptiert": [
+      "globalization"
+    ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   },
   {
-    "stufe": 4,
-    "frage": "What is the English word for „Ausbildung“ (in a job, e.g. as a mechanic)?",
-    "antwort": "apprenticeship",
-    "akzeptiert": [
-      "vocational training",
-      "training"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. Auch „vocational training“ oder „training“ zählen; „education“ allein ist zu ungenau."
-  },
-  {
-    "stufe": 4,
-    "frage": "What is the English word for „Einwanderung“?",
-    "antwort": "immigration",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 4,
-    "frage": "What is the English word for „Selbstbewusstsein“?",
-    "antwort": "self-confidence",
-    "akzeptiert": [
-      "confidence",
-      "self confidence",
-      "self-esteem"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „self-conscious(ness)“ ist falsch – das heißt „unsicher/befangen“."
-  },
-  {
-    "stufe": 4,
-    "frage": "False friend: „eventuell“ does NOT mean 'eventually'. What is the right English word?",
-    "antwort": "possibly",
-    "akzeptiert": [
-      "maybe",
-      "perhaps"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „possibly“, „maybe“ und „perhaps“ zählen; „eventually“ ist falsch."
-  },
-  {
+    "runde": 3,
     "stufe": 5,
-    "frage": "What is the English word for „Gleichgültigkeit“?",
-    "antwort": "indifference",
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
+    "frage": "Which noun means 'fear or hatred of foreigners'?",
+    "antwort": "xenophobia",
+    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal. „racism“ nur mit Nachsicht; gesucht ist xenophobia."
   },
   {
+    "runde": 3,
     "stufe": 5,
-    "frage": "What is the English word for „Lebenslauf“?",
-    "antwort": "CV",
+    "frage": "What is the English word for „Rücksicht“ (z.B. „Rücksicht auf andere nehmen“)?",
+    "antwort": "consideration",
     "akzeptiert": [
-      "curriculum vitae",
-      "résumé",
-      "resume"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the English word for „Geschwister“?",
-    "antwort": "siblings",
-    "akzeptiert": [
-      "sibling"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the English word for „Vorstellungsgespräch“?",
-    "antwort": "job interview",
-    "akzeptiert": [
-      "interview"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the English word for „Gerechtigkeit“?",
-    "antwort": "justice",
-    "akzeptiert": [
-      "fairness"
-    ],
-    "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
-  },
-  {
-    "stufe": 5,
-    "frage": "What is the English word for „Wohltätigkeitsorganisation“?",
-    "antwort": "charity",
-    "akzeptiert": [
-      "charity organisation",
-      "charity organization"
+      "respect",
+      "thoughtfulness",
+      "consideration for others"
     ],
     "bewertung": "Antwort auf Englisch; Tippfehler und Groß-/Kleinschreibung egal."
   }
