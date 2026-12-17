@@ -1,0 +1,1368 @@
+[
+  {
+    "stufe": 1,
+    "frage": "Welche Ratte gehört Ron im ersten Teil – die sich später als verwandelter Zauberer entpuppt?",
+    "antwort": "Krätze",
+    "akzeptiert": [
+      "Scabbers"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Welches Hogwarts-Haus hat eine Schlange im Wappen?",
+    "antwort": "Slytherin"
+  },
+  {
+    "stufe": 1,
+    "frage": "Welches Hogwarts-Haus hat einen Dachs im Wappen?",
+    "antwort": "Hufflepuff"
+  },
+  {
+    "stufe": 1,
+    "frage": "Welches Hogwarts-Haus steht vor allem für Klugheit und Weisheit?",
+    "antwort": "Ravenclaw"
+  },
+  {
+    "stufe": 1,
+    "frage": "Welcher Gegenstand teilt die Erstklässler bei der Auswahlzeremonie in die Häuser ein?",
+    "antwort": "Sprechender Hut",
+    "akzeptiert": [
+      "Der Sprechende Hut",
+      "Sorting Hat"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Worauf fliegen die Spieler beim Quidditch?",
+    "antwort": "Besen",
+    "akzeptiert": [
+      "Besen",
+      "Rennbesen",
+      "Besenstiel"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Welche strenge Lehrerin unterrichtet Verwandlung und ist Hauslehrerin von Gryffindor?",
+    "antwort": "Minerva McGonagall",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 1,
+    "frage": "Welche Farbe haben die Haare von Ron und seiner ganzen Familie?",
+    "antwort": "rot",
+    "akzeptiert": [
+      "rote Haare",
+      "rothaarig",
+      "orange"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Wie lautet der Nachname von Harrys Onkel und Tante, bei denen er aufwächst?",
+    "antwort": "Dursley",
+    "akzeptiert": [
+      "Dursleys"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Welche zwei Farben hat das Haus Gryffindor?",
+    "antwort": "Rot und Gold",
+    "akzeptiert": [
+      "Gold und Rot",
+      "Scharlachrot und Gold"
+    ],
+    "bewertung": "Beide Farben müssen genannt sein."
+  },
+  {
+    "stufe": 1,
+    "frage": "In welcher versteckten Londoner Einkaufsstraße kauft Harry seine Schulsachen?",
+    "antwort": "Winkelgasse",
+    "akzeptiert": [
+      "Diagon Alley"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "An welchem Wettbewerb zwischen drei Zauberschulen nimmt Harry im vierten Teil teil?",
+    "antwort": "Trimagisches Turnier",
+    "akzeptiert": [
+      "Trimagische Turnier",
+      "Triwizard Tournament"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Wie heißt Rons jüngere Schwester, die Harry später heiratet?",
+    "antwort": "Ginny Weasley",
+    "akzeptiert": [
+      "Ginny",
+      "Ginevra"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Auf welcher Position spielt Harry in der Quidditch-Mannschaft von Gryffindor?",
+    "antwort": "Sucher",
+    "akzeptiert": [
+      "Seeker"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Mit welchem roten Dampfzug fahren die Schüler zu Schuljahresbeginn nach Hogwarts?",
+    "antwort": "Hogwarts-Express",
+    "akzeptiert": [
+      "Hogwarts Express"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Welche Tiere stellen in der Zaubererwelt Briefe und Pakete zu?",
+    "antwort": "Eulen",
+    "akzeptiert": [
+      "Eule"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Wie heißen Rons Zwillingsbrüder, die später einen Scherzartikelladen eröffnen?",
+    "antwort": "Fred und George",
+    "akzeptiert": [
+      "George und Fred"
+    ],
+    "bewertung": "Beide Vornamen müssen genannt sein."
+  },
+  {
+    "stufe": 1,
+    "frage": "Bertie Botts ___ jeder Geschmacksrichtung: Welches Wort fehlt im Namen dieser Süßigkeit?",
+    "antwort": "Bohnen",
+    "akzeptiert": [
+      "Bohne"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Welcher Schauspieler spielte Harry Potter in allen acht Filmen?",
+    "antwort": "Daniel Radcliffe",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 1,
+    "frage": "Welche britische Autorin hat die Harry-Potter-Bücher geschrieben?",
+    "antwort": "J. K. Rowling",
+    "akzeptiert": [
+      "Joanne K. Rowling",
+      "Joanne Rowling",
+      "JK Rowling"
+    ],
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 1,
+    "frage": "Aus wie vielen Bänden besteht die Harry-Potter-Hauptreihe?",
+    "antwort": "7",
+    "akzeptiert": [
+      "sieben"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Wie viele Harry-Potter-Filme gibt es (ohne „Phantastische Tierwesen“)?",
+    "antwort": "8",
+    "akzeptiert": [
+      "acht"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Welcher Schauspieler spielte Ron Weasley in den Filmen?",
+    "antwort": "Rupert Grint",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 1,
+    "frage": "Mit welchem Zauberspruch beschwört man einen Patronus?",
+    "antwort": "Expecto Patronum",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 1,
+    "frage": "Welche Wesen in Kapuzenumhängen saugen Menschen alles Glück aus und lassen sich mit einem Patronus vertreiben?",
+    "antwort": "Dementoren",
+    "akzeptiert": [
+      "Dementor",
+      "Dementors"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Wie heißt Voldemorts riesige Schlange?",
+    "antwort": "Nagini"
+  },
+  {
+    "stufe": 1,
+    "frage": "Mit welchem Zauberspruch bringt man die Spitze seines Zauberstabs zum Leuchten?",
+    "antwort": "Lumos",
+    "bewertung": "Kleine Tippfehler okay. Auch ‚Lumos Maxima‘ gilt."
+  },
+  {
+    "stufe": 1,
+    "frage": "Welches süße, schaumige Getränk trinken Harry und seine Freunde gern in den Drei Besen in Hogsmeade?",
+    "antwort": "Butterbier",
+    "akzeptiert": [
+      "Butterbeer"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Wie nennen sich die Anhänger Lord Voldemorts, die maskiert auftreten?",
+    "antwort": "Todesser",
+    "akzeptiert": [
+      "Death Eaters"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Wie heißt Harrys blonder Rivale aus Slytherin?",
+    "antwort": "Draco Malfoy",
+    "bewertung": "Vorname oder Nachname reicht."
+  },
+  {
+    "stufe": 1,
+    "frage": "Ergänze den Titel des siebten Bandes: „Harry Potter und die … des Todes“?",
+    "antwort": "Heiligtümer",
+    "akzeptiert": [
+      "Heiligtuemer"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Aus welchem Land stammt J. K. Rowling?",
+    "antwort": "Großbritannien",
+    "akzeptiert": [
+      "England",
+      "Vereinigtes Königreich",
+      "UK"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Wie nennt man in Harry Potter Menschen ohne Zauberkräfte?",
+    "antwort": "Muggel",
+    "akzeptiert": [
+      "Muggle",
+      "Muggles"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Welcher Entwaffnungszauber ist Harrys Markenzeichen – auch im letzten Duell gegen Voldemort?",
+    "antwort": "Expelliarmus",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 1,
+    "frage": "Welches Kleidungsstück macht Harry unsichtbar?",
+    "antwort": "Tarnumhang",
+    "akzeptiert": [
+      "Unsichtbarkeitsumhang",
+      "Umhang"
+    ]
+  },
+  {
+    "stufe": 1,
+    "frage": "Mit welchem Zauberspruch öffnet Hermine verschlossene Türen?",
+    "antwort": "Alohomora",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 2,
+    "frage": "Zu welcher Art Tierwesen – halb Adler, halb Pferd – gehört Seidenschnabel?",
+    "antwort": "Hippogreif",
+    "akzeptiert": [
+      "Hippogriff"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie heißt das Zaubererdorf bei Hogwarts, das Schüler ab dem dritten Schuljahr besuchen dürfen?",
+    "antwort": "Hogsmeade"
+  },
+  {
+    "stufe": 2,
+    "frage": "Welche Süßigkeit hüpft davon, sobald man sie auspackt, und enthält eine Sammelkarte berühmter Zauberer?",
+    "antwort": "Schokofrosch",
+    "akzeptiert": [
+      "Schokofrösche",
+      "Schokoladenfrosch"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Welcher eitle Bestsellerautor mit strahlendem Lächeln unterrichtet im zweiten Teil Verteidigung gegen die dunklen Künste?",
+    "antwort": "Gilderoy Lockhart",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Welche Lehrerin mit riesiger Brille unterrichtet Wahrsagen und sagt ständig Harrys Tod voraus?",
+    "antwort": "Sybill Trelawney",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie heißt die Kröte von Neville Longbottom, die ständig verloren geht?",
+    "antwort": "Trevor"
+  },
+  {
+    "stufe": 2,
+    "frage": "Welches riesige Schlangenwesen haust in der Kammer des Schreckens?",
+    "antwort": "Basilisk"
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie heißt das Geistermädchen, das in einer Mädchentoilette in Hogwarts spukt?",
+    "antwort": "Maulende Myrte",
+    "akzeptiert": [
+      "Myrte",
+      "Moaning Myrtle"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Mit welchem Gegenstand reisen Harry und Hermine im dritten Teil in der Zeit zurück?",
+    "antwort": "Zeitumkehrer",
+    "akzeptiert": [
+      "Time-Turner"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Welches magische Pergament zeigt jede Person in Hogwarts und wo sie sich gerade befindet?",
+    "antwort": "Karte des Rumtreibers",
+    "akzeptiert": [
+      "Rumtreiberkarte",
+      "Marauder's Map"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie heißt der mürrische Hausmeister von Hogwarts, dem die Katze Mrs. Norris gehört?",
+    "antwort": "Argus Filch",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie viele Spieler hat eine Quidditch-Mannschaft auf dem Feld?",
+    "antwort": "7",
+    "akzeptiert": [
+      "sieben"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie heißen die zwei schwarzen Bälle beim Quidditch, die die Spieler von ihren Besen stoßen wollen?",
+    "antwort": "Klatscher",
+    "akzeptiert": [
+      "Bludger"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Welches Rennbesen-Modell bekommt Harry im ersten Schuljahr von Professor McGonagall?",
+    "antwort": "Nimbus 2000",
+    "akzeptiert": [
+      "Nimbus Zweitausend"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "In welches Tier kann sich Sirius Black als Animagus verwandeln?",
+    "antwort": "Hund",
+    "akzeptiert": [
+      "schwarzer Hund",
+      "großer schwarzer Hund"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie heißt Hagrids alte Riesenspinne, die im Verbotenen Wald lebt?",
+    "antwort": "Aragog"
+  },
+  {
+    "stufe": 2,
+    "frage": "Welches Gestaltwandler-Wesen nimmt die Form dessen an, wovor man sich am meisten fürchtet?",
+    "antwort": "Irrwicht",
+    "akzeptiert": [
+      "Boggart"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Welcher Hufflepuff-Champion wird am Ende des vierten Teils getötet?",
+    "antwort": "Cedric Diggory",
+    "bewertung": "Vor- oder Nachname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Welche Lehrerin in Rosa mit Katzentellern an der Wand übernimmt im fünften Teil Verteidigung gegen die dunklen Künste?",
+    "antwort": "Dolores Umbridge",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie viele Heiligtümer des Todes gibt es?",
+    "antwort": "3",
+    "akzeptiert": [
+      "drei"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Tarnumhang, Stein der Auferstehung und …? Welches ist das dritte Heiligtum des Todes?",
+    "antwort": "Elderstab",
+    "akzeptiert": [
+      "Elder Wand",
+      "Todesstab"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie heißen die Gegenstände, in denen Voldemort Teile seiner Seele versteckt hat?",
+    "antwort": "Horkruxe",
+    "akzeptiert": [
+      "Horkrux",
+      "Horcrux",
+      "Horcruxes"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie hieß Lord Voldemort ursprünglich mit bürgerlichem Namen?",
+    "antwort": "Tom Riddle",
+    "akzeptiert": [
+      "Tom Vorlost Riddle",
+      "Tom Marvolo Riddle"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Welche Todesserin mit wilden schwarzen Locken tötet im fünften Teil Sirius Black?",
+    "antwort": "Bellatrix Lestrange",
+    "bewertung": "Vorname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie heißt der geheime Bund, den Dumbledore gegen Voldemort gegründet hat?",
+    "antwort": "Orden des Phönix",
+    "akzeptiert": [
+      "Phönixorden",
+      "Order of the Phoenix"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Wer entpuppt sich im sechsten Teil als der „Halbblutprinz“?",
+    "antwort": "Severus Snape",
+    "bewertung": "Vor- oder Nachname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Welcher Schauspieler spielte Lord Voldemort ab dem vierten Film?",
+    "antwort": "Ralph Fiennes",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie heißt Dumbledores Phönix?",
+    "antwort": "Fawkes"
+  },
+  {
+    "stufe": 2,
+    "frage": "Welche verträumte Ravenclaw-Schülerin trägt Radieschen-Ohrringe und glaubt an Schrumpfhörnige Schnarchkackler?",
+    "antwort": "Luna Lovegood",
+    "bewertung": "Vorname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Welcher Trank lässt einen für eine Stunde wie eine andere Person aussehen?",
+    "antwort": "Vielsaft-Trank",
+    "akzeptiert": [
+      "Vielsafttrank",
+      "Polyjuice Potion"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Wie heißt Dracos Vater, ein Todesser mit langen weißblonden Haaren?",
+    "antwort": "Lucius Malfoy",
+    "bewertung": "Vorname reicht (Nachname allein nicht, da mehrdeutig)."
+  },
+  {
+    "stufe": 2,
+    "frage": "Wer tötet in der Schlacht um Hogwarts Voldemorts Schlange mit dem Schwert Gryffindors?",
+    "antwort": "Neville Longbottom",
+    "bewertung": "Vor- oder Nachname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Welcher Schauspieler spielte Severus Snape?",
+    "antwort": "Alan Rickman",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Welcher Schauspieler spielte Draco Malfoy?",
+    "antwort": "Tom Felton",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 2,
+    "frage": "Welche geheime Schülergruppe gründen Harry und seine Freunde im fünften Teil, um Verteidigung zu trainieren?",
+    "antwort": "Dumbledores Armee",
+    "akzeptiert": [
+      "DA",
+      "Dumbledore's Army"
+    ]
+  },
+  {
+    "stufe": 2,
+    "frage": "Auf welchem Tier fliehen Harry, Ron und Hermine im siebten Teil aus der Zaubererbank?",
+    "antwort": "Drache",
+    "akzeptiert": [
+      "Drachen"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Wer verbirgt sich in Wahrheit hinter Rons Ratte Krätze?",
+    "antwort": "Peter Pettigrew",
+    "akzeptiert": [
+      "Wurmschwanz",
+      "Pettigrew",
+      "Wormtail"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie heißt der berühmte Süßigkeitenladen in Hogsmeade?",
+    "antwort": "Honigtopf",
+    "akzeptiert": [
+      "Der Honigtopf",
+      "Honeydukes"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie heißt das Gasthaus in Hogsmeade, in dem Madam Rosmerta Butterbier ausschenkt?",
+    "antwort": "Drei Besen",
+    "akzeptiert": [
+      "Die drei Besen",
+      "Three Broomsticks"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "In welchem Laden in der Winkelgasse kauft Harry seinen Zauberstab?",
+    "antwort": "Ollivanders",
+    "akzeptiert": [
+      "Ollivander"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Welche Professorin unterrichtet Kräuterkunde und ist Hauslehrerin von Hufflepuff?",
+    "antwort": "Professor Sprout",
+    "akzeptiert": [
+      "Pomona Sprout",
+      "Sprout"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Welcher sehr kleine Professor unterrichtet Zauberkunst und ist Hauslehrer von Ravenclaw?",
+    "antwort": "Filius Flitwick",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie heißt der rote Ball beim Quidditch, mit dem die Jäger Tore werfen?",
+    "antwort": "Quaffel",
+    "akzeptiert": [
+      "Quaffle"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie viele Punkte bekommt eine Mannschaft beim Quidditch für das Fangen des Goldenen Schnatzes?",
+    "antwort": "150",
+    "akzeptiert": [
+      "hundertfünfzig"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Gegen welche Drachenart muss Harry bei der ersten Aufgabe des Trimagischen Turniers antreten?",
+    "antwort": "Ungarischer Hornschwanz",
+    "akzeptiert": [
+      "Hornschwanz",
+      "Hungarian Horntail"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Welche Pflanze, deren Schrei tödlich sein kann, topfen die Schüler im zweiten Teil mit Ohrenschützern um?",
+    "antwort": "Alraune",
+    "akzeptiert": [
+      "Alraunen",
+      "Mandragora"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Mit welchem fliegenden Automodell der Weasleys fliegen Harry und Ron im zweiten Teil nach Hogwarts?",
+    "antwort": "Ford Anglia",
+    "bewertung": "‚Fliegendes Auto‘ allein reicht nicht, ‚Ford‘ reicht."
+  },
+  {
+    "stufe": 3,
+    "frage": "Welcher Baum auf dem Hogwarts-Gelände schlägt mit seinen Ästen um sich und demoliert das fliegende Auto?",
+    "antwort": "Peitschende Weide",
+    "akzeptiert": [
+      "Die Peitschende Weide",
+      "Whomping Willow"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie heißt der Spiegel im ersten Teil, der den sehnlichsten Wunsch des Betrachters zeigt?",
+    "antwort": "Spiegel Nerhegeb",
+    "akzeptiert": [
+      "Nerhegeb",
+      "Mirror of Erised",
+      "Erised"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Welcher stotternde Lehrer trägt im ersten Teil Voldemort unter seinem Turban?",
+    "antwort": "Quirrell",
+    "akzeptiert": [
+      "Professor Quirrell",
+      "Quirinus Quirrell"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Wer gibt sich im vierten Teil mithilfe von Vielsafttrank als „Mad-Eye“ Moody aus?",
+    "antwort": "Barty Crouch junior",
+    "akzeptiert": [
+      "Barty Crouch Jr.",
+      "Bartemius Crouch junior"
+    ],
+    "bewertung": "‚Barty Crouch‘ reicht."
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie heißt die französische Zauberschule, die zum Trimagischen Turnier anreist?",
+    "antwort": "Beauxbatons"
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie heißt die riesengroße Schulleiterin von Beauxbatons?",
+    "antwort": "Madame Maxime",
+    "akzeptiert": [
+      "Maxime",
+      "Olympe Maxime"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Welcher verzauberte Gegenstand bringt Harry und Cedric am Ende des Turniers zum Friedhof?",
+    "antwort": "Portschlüssel",
+    "akzeptiert": [
+      "Portkey"
+    ],
+    "bewertung": "Auch ‚Trimagischer Pokal‘ ist richtig."
+  },
+  {
+    "stufe": 3,
+    "frage": "In welchem Jahr erschien das erste Harry-Potter-Buch im englischen Original?",
+    "antwort": "1997"
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie lautet der Zauberspruch des Folterfluchs, eines der drei Unverzeihlichen Flüche?",
+    "antwort": "Crucio",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 3,
+    "frage": "Welcher Zaubereiminister leugnet im fünften Teil hartnäckig Voldemorts Rückkehr?",
+    "antwort": "Cornelius Fudge",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 3,
+    "frage": "Welche Aurorin im Orden des Phönix kann ihr Aussehen nach Belieben ändern und hasst ihren Vornamen?",
+    "antwort": "Nymphadora Tonks",
+    "akzeptiert": [
+      "Tonks"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie heißt der mürrische Hauself der Familie Black?",
+    "antwort": "Kreacher"
+  },
+  {
+    "stufe": 3,
+    "frage": "Unter welcher Adresse befindet sich das Hauptquartier des Ordens des Phönix?",
+    "antwort": "Grimmauldplatz 12",
+    "akzeptiert": [
+      "Grimmauld Place 12",
+      "12 Grimmauld Place",
+      "Grimmauldplatz"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie heißt der flüssige Glückstrank, den Harry im sechsten Teil von Slughorn gewinnt?",
+    "antwort": "Felix Felicis",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 3,
+    "frage": "Welcher Lehrer mit Walrossbart sammelt berühmte Schüler im „Slug-Club“?",
+    "antwort": "Horace Slughorn",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 3,
+    "frage": "Welchem Hogwarts-Gründer gehörte ursprünglich das Medaillon, das Voldemort zum Horkrux machte?",
+    "antwort": "Salazar Slytherin",
+    "akzeptiert": [
+      "Slytherin"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Durch welche Muggel-Einrichtung betreten Harry und Mr. Weasley als Besucher das Zaubereiministerium?",
+    "antwort": "Telefonzelle",
+    "akzeptiert": [
+      "Telefonhäuschen"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Welcher Werwolf und ehemalige Lehrer heiratet Tonks?",
+    "antwort": "Remus Lupin",
+    "bewertung": "Vor- oder Nachname reicht."
+  },
+  {
+    "stufe": 3,
+    "frage": "Welche Schauspielerin spielte Bellatrix Lestrange?",
+    "antwort": "Helena Bonham Carter",
+    "bewertung": "Nachname (Bonham Carter) reicht."
+  },
+  {
+    "stufe": 3,
+    "frage": "Welcher Schauspieler übernahm ab dem dritten Film die Rolle des Albus Dumbledore?",
+    "antwort": "Michael Gambon",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 3,
+    "frage": "Mit welchem Zauberspruch löscht Hermine im siebten Teil die Erinnerungen ihrer Eltern?",
+    "antwort": "Obliviate",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 3,
+    "frage": "Welchen Horkrux zerstört Ron mit dem Schwert Gryffindors?",
+    "antwort": "Medaillon",
+    "akzeptiert": [
+      "Slytherins Medaillon",
+      "Amulett"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Wie heißt der Magizoologe, der Hauptfigur der „Phantastische Tierwesen“-Filme ist?",
+    "antwort": "Newt Scamander",
+    "bewertung": "Vor- oder Nachname reicht."
+  },
+  {
+    "stufe": 3,
+    "frage": "Welches Zeichen aus Totenkopf und Schlange tragen Todesser auf dem Unterarm?",
+    "antwort": "Dunkles Mal",
+    "akzeptiert": [
+      "Dark Mark",
+      "das Dunkle Mal"
+    ]
+  },
+  {
+    "stufe": 3,
+    "frage": "Welcher Schauspieler spielte Sirius Black?",
+    "antwort": "Gary Oldman",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 4,
+    "frage": "Welche Pflanze isst Harry in den Büchern bei der zweiten Turnieraufgabe, um unter Wasser atmen zu können?",
+    "antwort": "Dianthuskraut",
+    "akzeptiert": [
+      "Gillyweed"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt der Poltergeist von Hogwarts, der in den Filmen komplett gestrichen wurde?",
+    "antwort": "Peeves"
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie wird der Hausgeist von Gryffindor genannt, dessen Kopf nicht ganz abgetrennt ist?",
+    "antwort": "Fast Kopfloser Nick",
+    "akzeptiert": [
+      "Der fast kopflose Nick",
+      "Nearly Headless Nick",
+      "Sir Nicholas"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt der Scherzartikelladen in Hogsmeade, in dem man z. B. Stinkbomben kaufen kann?",
+    "antwort": "Zonkos",
+    "akzeptiert": [
+      "Zonko",
+      "Zonko's Scherzartikelladen"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Welches Land gewinnt im vierten Buch die Quidditch-Weltmeisterschaft – obwohl Krum den Schnatz fängt?",
+    "antwort": "Irland",
+    "akzeptiert": [
+      "Ireland"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt die winzige Eule, die Sirius Ron am Ende des dritten Bandes schenkt?",
+    "antwort": "Pigwidgeon",
+    "akzeptiert": [
+      "Pig"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt der Kapitän der Gryffindor-Quidditchmannschaft in Harrys ersten drei Schuljahren?",
+    "antwort": "Oliver Wood",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 4,
+    "frage": "Welches Besenmodell spendiert Lucius Malfoy im zweiten Teil der ganzen Slytherin-Mannschaft?",
+    "antwort": "Nimbus 2001",
+    "akzeptiert": [
+      "Nimbus Zweitausendeins"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "In welchem Buchladen der Winkelgasse signiert Gilderoy Lockhart seine Bücher?",
+    "antwort": "Flourish & Blotts",
+    "akzeptiert": [
+      "Flourish und Blotts",
+      "Flourish and Blotts"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt der zwielichtige Laden in der Knockturngasse, in dem Harry im zweiten Teil landet?",
+    "antwort": "Borgin & Burkes",
+    "akzeptiert": [
+      "Borgin und Burkes",
+      "Borgin and Burkes"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt der lila Dreideckerbus, der gestrandete Hexen und Zauberer abholt?",
+    "antwort": "Fahrender Ritter",
+    "akzeptiert": [
+      "Der Fahrende Ritter",
+      "Knight Bus"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt der Schulleiter von Durmstrang im vierten Teil, ein ehemaliger Todesser?",
+    "antwort": "Igor Karkaroff",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 4,
+    "frage": "Welcher berühmte Alchemist ist der einzige bekannte Hersteller des Steins der Weisen?",
+    "antwort": "Nicolas Flamel",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 4,
+    "frage": "Welcher Geist unterrichtet in Hogwarts Geschichte der Zauberei?",
+    "antwort": "Professor Binns",
+    "akzeptiert": [
+      "Binns",
+      "Cuthbert Binns"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Welche betörenden Wesen treten bei der Quidditch-WM als Maskottchen der bulgarischen Mannschaft auf?",
+    "antwort": "Veela",
+    "akzeptiert": [
+      "Veelas"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "In welches Tier kann sich die Klatschreporterin Rita Kimmkorn als nicht registrierte Animagus verwandeln?",
+    "antwort": "Käfer",
+    "akzeptiert": [
+      "Mistkäfer"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "In welchem rosa Gegenstand versteckt Hagrid die Reste seines zerbrochenen Zauberstabs?",
+    "antwort": "Regenschirm",
+    "akzeptiert": [
+      "Schirm"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Welches grüne Wassertierwesen mit langen Fingern zeigt Lupin im dritten Teil in einem Aquarium?",
+    "antwort": "Grindeloh",
+    "akzeptiert": [
+      "Grindylow"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie lautet der Zauberspruch des Imperius-Fluchs?",
+    "antwort": "Imperio",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 4,
+    "frage": "In welcher Abteilung des Zaubereiministeriums wird die Prophezeiung über Harry und Voldemort aufbewahrt?",
+    "antwort": "Mysteriumsabteilung",
+    "akzeptiert": [
+      "Department of Mysteries"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie viele Horkruxe hat Voldemort absichtlich erschaffen?",
+    "antwort": "6",
+    "akzeptiert": [
+      "sechs"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt das Haus von Bill und Fleur am Meer, in dessen Garten Dobby begraben wird?",
+    "antwort": "Muschelhaus",
+    "akzeptiert": [
+      "Shell Cottage"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt Albus Dumbledores jüngerer Bruder?",
+    "antwort": "Aberforth",
+    "akzeptiert": [
+      "Aberforth Dumbledore"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt der schäbige Pub in Hogsmeade, den Dumbledores Bruder führt?",
+    "antwort": "Eberkopf",
+    "akzeptiert": [
+      "Hog's Head",
+      "Zum Eberkopf"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "An welchem Ort am Meer versteckte Voldemort das Medaillon, das Harry und Dumbledore im sechsten Teil holen?",
+    "antwort": "Höhle",
+    "akzeptiert": [
+      "Felsenhöhle",
+      "Grotte",
+      "Hoehle"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Welcher Gegenstand Rowena Ravenclaws wurde zum Horkrux?",
+    "antwort": "Diadem"
+  },
+  {
+    "stufe": 4,
+    "frage": "Welcher Gegenstand Helga Hufflepuffs wurde zum Horkrux?",
+    "antwort": "Becher",
+    "akzeptiert": [
+      "Kelch",
+      "Pokal"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Wer zerstört in der Kammer des Schreckens den Becher-Horkrux mit einem Basiliskenzahn?",
+    "antwort": "Hermine",
+    "akzeptiert": [
+      "Hermine Granger",
+      "Hermione"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Welche irische Schauspielerin spielte Luna Lovegood?",
+    "antwort": "Evanna Lynch",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt der brutale Werwolf, der mit den Todessern kämpft und Bill Weasley verletzt?",
+    "antwort": "Fenrir Greyback",
+    "bewertung": "Vor- oder Nachname reicht."
+  },
+  {
+    "stufe": 4,
+    "frage": "Wer wird im sechsten Teil Nachfolger von Cornelius Fudge als Zaubereiminister?",
+    "antwort": "Rufus Scrimgeour",
+    "bewertung": "Nachname reicht. Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 4,
+    "frage": "Mit welchem Fluch aus dem Buch des Halbblutprinzen verletzt Harry Draco im Waschraum schwer?",
+    "antwort": "Sectumsempra",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 4,
+    "frage": "Was steckt Harry dem vergifteten Ron im sechsten Teil in den Mund, um ihm das Leben zu retten?",
+    "antwort": "Bezoar"
+  },
+  {
+    "stufe": 4,
+    "frage": "Wie heißt der stärkste Liebestrank der Welt, der für jeden anders riecht?",
+    "antwort": "Amortentia",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 4,
+    "frage": "In welchem Dorf liegen Harrys Eltern begraben?",
+    "antwort": "Godric’s Hollow",
+    "akzeptiert": [
+      "Godrics Hollow",
+      "Godric's Hollow"
+    ]
+  },
+  {
+    "stufe": 4,
+    "frage": "Welches Ordensmitglied mit magischem Auge stirbt im siebten Teil bei Harrys Flucht aus dem Ligusterweg?",
+    "antwort": "Alastor Moody",
+    "akzeptiert": [
+      "Mad-Eye Moody",
+      "Mad Eye",
+      "Moody"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Welche Brausebonbons aus dem Honigtopf lassen einen beim Lutschen ein paar Zentimeter über dem Boden schweben?",
+    "antwort": "Zischende Wissbies",
+    "akzeptiert": [
+      "Wissbies",
+      "Fizzing Whizzbees"
+    ],
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 5,
+    "frage": "Welche Scherz-Süßigkeit von Fred und George verwandelt Neville im vierten Band kurzzeitig in einen Vogel?",
+    "antwort": "Kanarienkremschnitten",
+    "akzeptiert": [
+      "Kanarienkremschnitte",
+      "Canary Creams"
+    ],
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 5,
+    "frage": "Welche selbst gezüchteten, explodierenden Kreuzungen müssen die Schüler im vierten Band bei Hagrid pflegen?",
+    "antwort": "Knallrümpfige Kröter",
+    "akzeptiert": [
+      "Kröter",
+      "Blast-Ended Skrewts"
+    ],
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 5,
+    "frage": "Welches einbeinige Wesen lockt Wanderer mit einem Licht in die Sümpfe und wird von Lupin im Unterricht gezeigt?",
+    "antwort": "Hinkepank",
+    "akzeptiert": [
+      "Hinkypunk"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Welchen Geburtstag hatte Nicolas Flamel laut dem ersten Band im Jahr zuvor gefeiert?",
+    "antwort": "665",
+    "akzeptiert": [
+      "665.",
+      "sechshundertfünfundsechzig"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "In welchem Ort in der Grafschaft Surrey liegt der Ligusterweg?",
+    "antwort": "Little Whinging"
+  },
+  {
+    "stufe": 5,
+    "frage": "Aus welchem Holz ist Harrys Zauberstab gefertigt?",
+    "antwort": "Stechpalme",
+    "akzeptiert": [
+      "Stechpalmenholz",
+      "Holly"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "In welchem Geschäft der Winkelgasse kauft Hagrid Harry die Schneeeule Hedwig?",
+    "antwort": "Eeylops Eulenkaufhaus",
+    "akzeptiert": [
+      "Eeylops"
+    ],
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 5,
+    "frage": "Wie hieß Hagrids Mutter, eine Riesin?",
+    "antwort": "Fridwulfa"
+  },
+  {
+    "stufe": 5,
+    "frage": "Welche Hexe vertritt Hagrid im vierten Band im Fach Pflege magischer Geschöpfe?",
+    "antwort": "Professor Raue-Pritsche",
+    "akzeptiert": [
+      "Raue-Pritsche",
+      "Wilhelmina Raue-Pritsche",
+      "Grubbly-Plank"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Welcher Ritter aus einem Gemälde bewacht im dritten Band vorübergehend den Gryffindor-Turm statt der Fetten Dame?",
+    "antwort": "Sir Cadogan",
+    "akzeptiert": [
+      "Cadogan"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Wie heißt das Sucher-Manöver, bei dem Krum einen Sturzflug zum Boden antäuscht, um den Gegner aufprallen zu lassen?",
+    "antwort": "Wronski-Bluff",
+    "akzeptiert": [
+      "Wronski-Finte",
+      "Wronski Feint",
+      "Wronski"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Welcher ehemalige Treiber leitet die Abteilung für Magische Spiele und Sportarten und ist Punktrichter beim Trimagischen Turnier?",
+    "antwort": "Ludo Bagman",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 5,
+    "frage": "Wie heißt der pickelige Schaffner des Fahrenden Ritters im dritten Teil?",
+    "antwort": "Stan Shunpike",
+    "bewertung": "Vorname oder Nachname reicht."
+  },
+  {
+    "stufe": 5,
+    "frage": "Aus welchem Gringotts-Verlies holt Hagrid im ersten Band den Stein der Weisen? (Nummer)",
+    "antwort": "713",
+    "akzeptiert": [
+      "Verlies 713"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Welcher Kobold begleitet Harry und Hagrid im ersten Band hinunter zu den Verliesen von Gringotts?",
+    "antwort": "Griphook"
+  },
+  {
+    "stufe": 5,
+    "frage": "Welche Geschmacksrichtung erwischte Dumbledore laut dem ersten Band bei Bertie Botts Bohnen?",
+    "antwort": "Ohrenschmalz"
+  },
+  {
+    "stufe": 5,
+    "frage": "Welchen Trank braut Snape im dritten Band für Lupin, damit dieser sich bei Vollmond unter Kontrolle hat?",
+    "antwort": "Wolfsbanntrank",
+    "akzeptiert": [
+      "Wolfsbann-Trank",
+      "Wolfsbann",
+      "Wolfsbane Potion"
+    ],
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 5,
+    "frage": "Welcher Zauberer wird im siebten Teil per Imperius-Fluch zur Marionette und Zaubereiminister unter Voldemorts Kontrolle?",
+    "antwort": "Pius Thicknesse",
+    "bewertung": "Nachname reicht. Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 5,
+    "frage": "Welches Ordensmitglied wird nach Voldemorts Fall Zaubereiminister?",
+    "antwort": "Kingsley Shacklebolt",
+    "bewertung": "Vor- oder Nachname reicht."
+  },
+  {
+    "stufe": 5,
+    "frage": "Wofür stehen die Initialen „R.A.B.“ auf dem Zettel im falschen Medaillon? Nenne den Namen.",
+    "antwort": "Regulus Black",
+    "akzeptiert": [
+      "Regulus Arcturus Black",
+      "Regulus"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Wie hieß Voldemorts Mutter?",
+    "antwort": "Merope Gaunt",
+    "akzeptiert": [
+      "Merope",
+      "Merope Riddle"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Welchen berühmten Zauberstabmacher sucht Voldemort im siebten Teil, weil er den Elderstab einst besaß?",
+    "antwort": "Gregorowitsch",
+    "akzeptiert": [
+      "Gregorovitch"
+    ],
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 5,
+    "frage": "Welchen dunklen Zauberer besiegte Dumbledore 1945 in einem legendären Duell?",
+    "antwort": "Gellert Grindelwald",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 5,
+    "frage": "In welchem Jahr erschien „Harry Potter und der Stein der Weisen“ auf Deutsch?",
+    "antwort": "1998"
+  },
+  {
+    "stufe": 5,
+    "frage": "Welcher Hamburger Verlag veröffentlicht Harry Potter auf Deutsch?",
+    "antwort": "Carlsen",
+    "akzeptiert": [
+      "Carlsen Verlag"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Welchen Zauber des Halbblutprinzen nutzt Harry, damit andere nur ein Summen hören und nicht mithören können?",
+    "antwort": "Muffliato",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 5,
+    "frage": "Mit welchem Zauberspruch wird jemand am Knöchel kopfüber in die Luft gehängt?",
+    "antwort": "Levicorpus",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 5,
+    "frage": "Mit welchem Zauberspruch wird das Dunkle Mal in den Himmel gezaubert?",
+    "antwort": "Morsmordre",
+    "bewertung": "Kleine Tippfehler okay."
+  },
+  {
+    "stufe": 5,
+    "frage": "Für welchen Trank gewinnt Harry in Slughorns erster Stunde das Felix Felicis?",
+    "antwort": "Trank der lebenden Toten",
+    "akzeptiert": [
+      "Draught of Living Death",
+      "Trank des lebenden Todes"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Welcher Horkrux enthielt zugleich den Stein der Auferstehung?",
+    "antwort": "Ring",
+    "akzeptiert": [
+      "Gaunts Ring",
+      "Marvolo Gaunts Ring"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Über welches berühmte Eisenbahnviadukt in Schottland fährt der Hogwarts-Express in den Filmen?",
+    "antwort": "Glenfinnan-Viadukt",
+    "akzeptiert": [
+      "Glenfinnan",
+      "Glenfinnan Viaduct"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "In welchem Studio-Ort bei Watford nördlich von London wurden die Harry-Potter-Filme gedreht?",
+    "antwort": "Leavesden",
+    "akzeptiert": [
+      "Leavesden Studios",
+      "Warner Bros. Studios Leavesden"
+    ]
+  },
+  {
+    "stufe": 5,
+    "frage": "Unter welchem Pseudonym schreibt J. K. Rowling Kriminalromane?",
+    "antwort": "Robert Galbraith",
+    "bewertung": "Nachname reicht."
+  },
+  {
+    "stufe": 5,
+    "frage": "Welches diebische Ordensmitglied verkauft im siebten Teil Gegenstände aus dem Haus der Blacks?",
+    "antwort": "Mundungus Fletcher",
+    "akzeptiert": [
+      "Dung"
+    ],
+    "bewertung": "Vor- oder Nachname reicht."
+  },
+  {
+    "stufe": 5,
+    "frage": "Aus welchem Holz besteht Voldemorts Zauberstab?",
+    "antwort": "Eibe",
+    "akzeptiert": [
+      "Eibenholz",
+      "Yew"
+    ]
+  }
+]

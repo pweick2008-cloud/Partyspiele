@@ -32,6 +32,7 @@ const KATEGORIEN = [
   ["memes", "Memes & Internet"],
   ["mode", "Mode"],
   ["beauty", "Beauty"],
+  ["harrypotter", "Harry Potter"],
   // Themenpaket für den Englischunterricht (eigener Bereich in der Auswahl)
   ["en-sustainability", "Sustainability", "Englischunterricht"],
   ["en-us-history", "History of the USA", "Englischunterricht"],
